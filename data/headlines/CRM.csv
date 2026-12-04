@@ -488,6 +488,7 @@ c3fa3eb5-7ee8-371f-b97c-110b46113945,2026-12-03T11:28+00:00,Barrons.com,Dow’s 
 46309b3e-cd5e-3b77-aa02-442a16241523,2026-12-03T11:36+00:00,MT Newswires,"Social Buzz: Wallstreetbets Stocks Mixed Pre-Bell; Snowflake to Rise, Strategy to Fall",0.0
 8799f288-c80e-386b-ba15-64e7471e0ff5,2026-12-03T11:44+00:00,Investing.com,Main Street Businesses Run on HubSpot—Yet Shares Fell 14% This Month,0.296
 ec0a3d9f-824b-3012-98df-54ecbea03fae,2026-12-03T11:45+00:00,Investing.com,Every Office Runs on Workday—Yet AI Fears Knocked Shares Down 13%,-0.1531
+028f7d50-ce03-3b66-b749-454fb27b2915,2026-12-03T11:55+00:00,Proactive,MARKETS LIVE: Wall Street closes mixed as tech volatility keeps investors cautious,0.4404
 11cd43b9-dbab-3704-b8ce-8d586f371fd8,2026-12-03T12:30+00:00,The Wall Street Journal,Salesforce Blamed the Dollar for Its Guidance Miss. Investors Have Bigger Worries.,-0.6486
 152bfac6-7cfb-3377-8d7c-dae287979aeb,2026-12-03T12:41+00:00,Barrons.com,"Strategy, Coinbase, Nvidia, Salesforce, and More Stocks That Explain Today’s Market",0.5994
 87d34a94-7270-332c-bbe9-b0d067a18f91,2026-12-03T12:48+00:00,Stocktwits,CRM Stock Eyes 4-Month Low After Q4 Outlook Prompts Wall Street Price Target Cuts: Citi Warns Of 'Increased Uncertainty' Into FY28,-0.6705
@@ -500,9 +501,29 @@ d7550de9-7de1-3a51-8240-1e93f6a60b13,2026-12-03T12:55+00:00,Investor's Business 
 7a311b93-af96-3cb3-852e-95387d2daa66,2026-12-03T14:19+00:00,InvestorsHub,"Wall Street Futures Fall as Renewed Technology Concerns Weigh on Investor Sentiment: Dow Jones, S&P, Nasdaq",-0.8271
 d415cb39-ce7e-3f29-9994-d764571d9fb2,2026-12-03T14:22+00:00,GuruFocus.com,Salesforce CEO Marc Benioff delivers a troubling update to Wall Street,-0.7506
 0264c106-2f7b-3b28-ad1d-6e16dd188aee,2026-12-03T14:57+00:00,TIKR,Salesforce Sinks 10% on Soft Fourth-Quarter Guidance: Analyst Calls It “A Good House in a Bad Neighborhood”,0.25
+6d7ebbc7-f9f4-3ca6-a1c8-09b175a0407d,2026-12-03T15:03+00:00,Barchart,Stocks Pressured as Bitcoin Rout Spurs Risk-Off in Asset Markets,0.1531
 dde7b5ee-21a1-30ca-b758-6f976e67bf84,2026-12-03T15:04+00:00,24/7 Wall St.,VIX Today: What Wall Street’s Fear Gauge Is Telling Investors After the Opening Bell,-0.296
+9382444f-5abf-3d33-b31f-929a816c83a2,2026-12-03T15:08+00:00,Zacks,Salesforce Q3 Earnings Call Highlights AI Monetization & Growth,0.6369
 2c7d5194-5eda-4aa6-86ea-b1af2b78c120,2026-12-03T15:11+00:00,Yahoo Finance Video,"While Salesforce plummets, Snowflake is 'clearly benefiting' from AI: Q3 earnings",0.802
 66a171a7-acfb-3658-9499-9f440c4a2981,2026-12-03T15:16+00:00,24/7 Wall St.,"Your Cubicle Pays Rent to These Landlords: $90,000 Across These 3 Office REITs Pays More Than $4,300 a Year",-0.6908
+eec01bdb-2a6e-3457-b9bd-0949bf85961b,2026-12-03T15:16+00:00,Barrons.com,Salesforce's Worst Day Since 2024 Drags the Dow,-0.4404
 fa49d162-4d07-38f6-8944-1d9f0581aaf3,2026-12-03T15:17+00:00,GuruFocus.com,"Salesforce Cuts Its Share Count 14%, but Growth Is Cooling",0.5267
 a8b17762-be21-3a91-8e30-eb7651528f27,2026-12-03T15:24+00:00,Investor's Business Daily,"Stock Market Today: Dow Falls As Bitcoin Dives, Cybersecurity Stocks Jump; Huang Faces Senate (Live Coverage)",-0.2263
 e5697095-80de-39f0-88ef-ddfcbcbb8f1a,2026-12-03T15:28+00:00,Motley Fool,Salesforce (CRM) Q3 2027 Earnings Call Transcript,0.0
+77f7a1d3-650f-340f-a656-c15b474e8e7f,2026-12-03T15:44+00:00,Zacks,Salesforce Q3 Earnings Beat on Strong Sales & Investment Gains,0.765
+fd1de90a-927a-3a5f-aa8c-7075c3af0330,2026-12-03T15:47+00:00,TIKR,ServiceNow Sinks 5% as Salesforce’s Weak Forecast Hits Software: Baird Says It “Will Reignite Growth Fears”,-0.6808
+63cfc35e-1a1f-32e2-9a51-dd33ed78f65c,2026-12-03T15:47+00:00,24/7 Wall St.,Dow Jones Today: What Investors Should Watch After the Opening Bell,0.5106
+dce3a8cf-2b01-3a2f-8630-c0f9957e2e94,2026-12-03T15:51+00:00,Bloomberg,Quantum Stocks Soar on Encryption Concerns; Salesforce Falls on Outlook | Stock Movers,0.5994
+8eb27874-2a42-374b-9b1d-50effcdc4aca,2026-12-03T16:14+00:00,Barchart,AI Risk Warnings Weigh on Stocks,-0.5106
+d915b719-714f-4f58-b6a4-ef45f4e6d043,2026-12-03T16:33+00:00,Yahoo Finance Video,Jensen faces the Senate as an AI encryption scare rocks bitcoin,-0.2292
+ad8655f8-242a-3d3e-a289-de6ba7218d85,2026-12-03T17:42+00:00,Motley Fool,"Stock Market Today, Dec. 3: Wall Street's AI Trade Takes a Turn as Cybersecurity Stocks Surge and Nvidia CEO Faces Congress",0.0
+a7b78438-ea73-3384-a2f0-4afc6c5c4c0b,2026-12-03T19:28+00:00,Proactive,Salesforce shares fall 6% as weaker guidance overshadows AI momentum,0.7003
+558f1c4d-470c-31ac-9fd7-488484184437,2026-12-03T19:36+00:00,Trefis,Waiting On IGV To Catch Chips? History Is Mixed,0.4708
+01d7e0c4-6315-3bed-ab9d-87ba90a4f5fd,2026-12-03T19:55+00:00,Motley Fool,Salesforce: 3 Key Takeaways for Long-Term Investors,0.7351
+b72c17d8-a442-3cde-bc1f-b59bdcffe17a,2026-12-03T21:09+00:00,Kiplinger,"Dow Snaps Winning Streak as Salesforce, Nvidia Tumble: Stock Market Today",0.3612
+05cb4aa4-8224-4f2d-833e-5785fc0973af,2026-12-03T21:42+00:00,Yahoo Finance Video,Are encryption concerns a real threat or premature fear-mongering?,-0.4939
+f5a25a4d-4b71-3b81-a146-2a6221210f54,2026-12-03T21:55+00:00,The Wall Street Journal,"Tech, Media & Telecom Roundup: Market Talk",0.0
+94eddfd2-9cca-44bf-b6da-584fede9f0dc,2026-12-03T22:13+00:00,Yahoo Finance Video,Nvidia admits its chips reach China: What that costs shareholders,-0.1027
+0747688e-49db-35c6-8e6d-ef09c79e0ce7,2026-12-03T22:57+00:00,TIKR,"Microsoft Just Dropped 10% in a Month. Is It Time to Sell, or Load Up?",-0.4404
+72fdf474-216f-3cdb-81fc-86758331b345,2026-12-03T23:15+00:00,Simply Wall St.,Salesforce (CRM) Stock Price Sinks As Q3 Results Flag Slower Growth,0.5994
+943fc36d-aab4-3cf7-997c-ddca1ed5afa5,2026-12-03T23:25+00:00,Motley Fool,Why Salesforce Stock Fell Today,0.0
