@@ -1,8 +1,8 @@
 {
  "ticker": "SPY",
- "updated": "2026-12-10T04:08:53+00:00",
- "price": 724.75,
- "readings_from": "the close on 2026-12-09",
+ "updated": "2026-12-11T06:37:01+00:00",
+ "price": 703.5,
+ "readings_from": "the close on 2026-12-10",
  "history_from": "2016-12-12",
  "signals_tested": 23,
  "signals_missing": [
@@ -22,29 +22,29 @@
  ],
  "current": {
   "gap_open": null,
-  "ret_1d": 0.00054,
-  "ret_5d": -0.0191,
-  "ret_20d": -0.03356,
-  "rsi14": 43.94629,
-  "pct_ma20": -0.00814,
-  "pct_ma50": -0.03531,
-  "hv20": 0.2639,
-  "vol_expansion": 0.49112,
-  "volume_ratio": 0.80613,
-  "range_ratio": 1.10705,
-  "rel_qqq_5d": -0.00023,
-  "qqq_5d": -0.01887,
-  "smh_5d": -0.04317,
-  "peers_1d": 0.00449,
-  "peers_5d": -0.015,
-  "vix": 20.73,
-  "vix_chg_5d": 2.35,
-  "vix_term": 1.04631,
-  "tnx_chg_5d": -0.139,
-  "dxy_5d": -0.00161,
-  "oil_5d": -0.05805,
-  "wiki_spike": 0.88406,
-  "wiki_trend": 0.98989,
+  "ret_1d": -0.02932,
+  "ret_5d": -0.04827,
+  "ret_20d": -0.07411,
+  "rsi14": 35.72601,
+  "pct_ma20": -0.0335,
+  "pct_ma50": -0.06212,
+  "hv20": 0.2756,
+  "vol_expansion": 0.78179,
+  "volume_ratio": 1.1786,
+  "range_ratio": 1.86113,
+  "rel_qqq_5d": 0.01059,
+  "qqq_5d": -0.05886,
+  "smh_5d": -0.11868,
+  "peers_1d": -0.03144,
+  "peers_5d": -0.0479,
+  "vix": 26.23,
+  "vix_chg_5d": 7.77,
+  "vix_term": 1.08044,
+  "tnx_chg_5d": -0.147,
+  "dxy_5d": 0.006,
+  "oil_5d": -0.02904,
+  "wiki_spike": 0.86029,
+  "wiki_trend": 0.86788,
   "days_to_earn": null,
   "analyst_net_7d": null,
   "analyst_net_30d": null,
@@ -67,8 +67,8 @@
     "pairs_of": 231,
     "first": "2017-01-23",
     "last": "2026-12-07",
-    "mean_ret": 0.0026562807365321872,
-    "up_rate": 0.5847826086956521,
+    "mean_ret": 0.002656274402288186,
+    "up_rate": 0.5869565217391305,
     "beyond_1_move": 0.16304347826086957
    },
    "tests": [
@@ -78,7 +78,7 @@
      "target": "direction",
      "kind": "rank",
      "r_train": 0.0675,
-     "p_train": 0.227,
+     "p_train": 0.2276,
      "n_train": 322,
      "r_test": -0.1383,
      "p_test": 0.1059,
@@ -92,7 +92,7 @@
      "target": "size",
      "kind": "rank",
      "r_train": -0.0617,
-     "p_train": 0.2699,
+     "p_train": 0.2695,
      "n_train": 322,
      "r_test": 0.0907,
      "p_test": 0.2907,
@@ -105,7 +105,7 @@
      "label": "Opening gap on the sell day",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.004662497166746118,
+     "lo": 0.004662769552404813,
      "hi": null,
      "r_train": 0.109,
      "p_train": 0.1745,
@@ -122,7 +122,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.0037029407298804656,
+     "hi": -0.0037028809103007315,
      "r_train": 0.0001,
      "p_train": 0.9994,
      "n_train": 65,
@@ -138,7 +138,7 @@
      "target": "direction",
      "kind": "rank",
      "r_train": -0.0357,
-     "p_train": 0.5233,
+     "p_train": 0.523,
      "n_train": 322,
      "r_test": -0.1224,
      "p_test": 0.1529,
@@ -151,7 +151,7 @@
      "label": "Previous day's move",
      "target": "size",
      "kind": "rank",
-     "r_train": -0.1461,
+     "r_train": -0.146,
      "p_train": 0.0086,
      "n_train": 322,
      "r_test": -0.1953,
@@ -161,8 +161,8 @@
      "holds": true,
      "top_rate": 0.07608695652173914,
      "bottom_rate": 0.2608695652173913,
-     "top_mean": 0.0005404664744529483,
-     "bottom_mean": 0.006967713680231144,
+     "top_mean": 0.0005404537080103761,
+     "bottom_mean": 0.006967699189192159,
      "text": "When previous day's move was low, SPY's moves to Wednesday ran bigger than usual, in both directions. It rose past one expected move 26% of the time in the bottom fifth of readings vs 8% in the top fifth."
     },
     {
@@ -170,7 +170,7 @@
      "label": "Previous day's move",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.008460795445875479,
+     "lo": 0.008460665347383678,
      "hi": null,
      "r_train": -0.1158,
      "p_train": 0.1491,
@@ -187,7 +187,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.006657168462658757,
+     "hi": -0.006657169053431588,
      "r_train": 0.1003,
      "p_train": 0.2117,
      "n_train": 65,
@@ -212,8 +212,8 @@
      "holds": true,
      "top_rate": 0.09782608695652174,
      "bottom_rate": 0.33695652173913043,
-     "top_mean": -3.5535581054457754e-05,
-     "bottom_mean": 0.010634255722179518,
+     "top_mean": -3.55220011996374e-05,
+     "bottom_mean": 0.010634251019923801,
      "text": "When past week's move was high, SPY rose less by Wednesday: averaging -0.00% in the top fifth of readings vs +1.06% in the bottom fifth. It rose past one expected move 10% vs 34% of the time."
     },
     {
@@ -231,8 +231,8 @@
      "holds": true,
      "top_rate": 0.09782608695652174,
      "bottom_rate": 0.33695652173913043,
-     "top_mean": -3.5535581054457754e-05,
-     "bottom_mean": 0.010634255722179518,
+     "top_mean": -3.55220011996374e-05,
+     "bottom_mean": 0.010634251019923801,
      "text": "When past week's move was low, SPY's moves to Wednesday ran bigger than usual, in both directions. It rose past one expected move 34% of the time in the bottom fifth of readings vs 10% in the top fifth."
     },
     {
@@ -240,7 +240,7 @@
      "label": "Past week's move",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.016949822444370845,
+     "lo": 0.016949994628021384,
      "hi": null,
      "r_train": -0.1307,
      "p_train": 0.1036,
@@ -257,7 +257,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.012686452438797402,
+     "hi": -0.012686658859873655,
      "r_train": 0.2514,
      "p_train": 0.0017,
      "n_train": 65,
@@ -268,8 +268,8 @@
      "holds": true,
      "top_rate": 0.3368421052631579,
      "bottom_rate": 0.1178082191780822,
-     "top_mean": 0.010709823319692913,
-     "bottom_mean": 0.000560153214887615,
+     "top_mean": 0.010709820599123216,
+     "bottom_mean": 0.0005601459400982462,
      "text": "When past week's move was in its bottom fifth, SPY rose past one expected move by Wednesday 34% of the time, vs 12% otherwise (average move +1.07% vs +0.06%)."
     },
     {
@@ -305,7 +305,7 @@
      "label": "Past month's move",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.044990753079312246,
+     "lo": 0.04499064195559069,
      "hi": null,
      "r_train": -0.0621,
      "p_train": 0.4394,
@@ -322,7 +322,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.018424412489192486,
+     "hi": -0.01842436934712643,
      "r_train": 0.1255,
      "p_train": 0.1179,
      "n_train": 65,
@@ -347,8 +347,8 @@
      "holds": true,
      "top_rate": 0.13043478260869565,
      "bottom_rate": 0.33695652173913043,
-     "top_mean": 7.131472278024614e-05,
-     "bottom_mean": 0.010139027361407147,
+     "top_mean": 7.131846744585151e-05,
+     "bottom_mean": 0.010139009251115539,
      "text": "When RSI (14-day) was high, SPY rose less by Wednesday: averaging +0.01% in the top fifth of readings vs +1.01% in the bottom fifth. It rose past one expected move 13% vs 34% of the time."
     },
     {
@@ -370,7 +370,7 @@
      "label": "RSI (14-day)",
      "target": "high_end",
      "kind": "tail",
-     "lo": 66.6551262173853,
+     "lo": 66.65528475790585,
      "hi": null,
      "r_train": -0.1047,
      "p_train": 0.1922,
@@ -387,7 +387,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 45.09632032347084,
+     "hi": 45.096404983414885,
      "r_train": 0.218,
      "p_train": 0.0066,
      "n_train": 65,
@@ -398,8 +398,8 @@
      "holds": true,
      "top_rate": 0.33695652173913043,
      "bottom_rate": 0.11956521739130435,
-     "top_mean": 0.010139027361407147,
-     "bottom_mean": 0.000785594080313447,
+     "top_mean": 0.010139009251115539,
+     "bottom_mean": 0.0007855906900813474,
      "text": "When RSI (14-day) was in its bottom fifth, SPY rose past one expected move by Wednesday 34% of the time, vs 12% otherwise (average move +1.01% vs +0.08%)."
     },
     {
@@ -431,8 +431,8 @@
      "holds": true,
      "top_rate": 0.08695652173913043,
      "bottom_rate": 0.29347826086956524,
-     "top_mean": 0.002437795933783648,
-     "bottom_mean": 0.008422339080858618,
+     "top_mean": 0.002437806135081598,
+     "bottom_mean": 0.008422323209095327,
      "text": "When distance above 20-day average was low, SPY's moves to Wednesday ran bigger than usual, in both directions. It rose past one expected move 29% of the time in the bottom fifth of readings vs 9% in the top fifth."
     },
     {
@@ -440,7 +440,7 @@
      "label": "Distance above 20-day average",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.022470325460016666,
+     "lo": 0.022470295282214985,
      "hi": null,
      "r_train": -0.0207,
      "p_train": 0.797,
@@ -457,7 +457,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.012782198281361578,
+     "hi": -0.012782197742420353,
      "r_train": 0.0873,
      "p_train": 0.2766,
      "n_train": 65,
@@ -500,7 +500,7 @@
      "label": "Distance above 50-day average",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.03914048441676986,
+     "lo": 0.0391403296665978,
      "hi": null,
      "r_train": -0.1313,
      "p_train": 0.1046,
@@ -517,7 +517,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.010669868053124998,
+     "hi": -0.010669929827195612,
      "r_train": 0.1323,
      "p_train": 0.102,
      "n_train": 64,
@@ -535,8 +535,8 @@
      "r_train": 0.1199,
      "p_train": 0.0314,
      "n_train": 322,
-     "r_test": 0.113,
-     "p_test": 0.1871,
+     "r_test": 0.1133,
+     "p_test": 0.1863,
      "n_test": 138,
      "found": false,
      "holds": false
@@ -549,8 +549,8 @@
      "r_train": -0.1168,
      "p_train": 0.0362,
      "n_train": 322,
-     "r_test": -0.1364,
-     "p_test": 0.1107,
+     "r_test": -0.136,
+     "p_test": 0.1118,
      "n_test": 138,
      "found": false,
      "holds": false
@@ -560,7 +560,7 @@
      "label": "Recent volatility (20-day)",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.2166829895116916,
+     "lo": 0.21668324820489293,
      "hi": null,
      "r_train": 0.0114,
      "p_train": 0.8867,
@@ -577,7 +577,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 0.07991889441745406,
+     "hi": 0.07991908362751073,
      "r_train": -0.0169,
      "p_train": 0.8329,
      "n_train": 65,
@@ -592,8 +592,8 @@
      "label": "Volatility picking up (5-day vs 20-day)",
      "target": "direction",
      "kind": "rank",
-     "r_train": 0.0416,
-     "p_train": 0.457,
+     "r_train": 0.0417,
+     "p_train": 0.4561,
      "n_train": 322,
      "r_test": 0.0983,
      "p_test": 0.2516,
@@ -607,7 +607,7 @@
      "target": "size",
      "kind": "rank",
      "r_train": 0.0943,
-     "p_train": 0.0912,
+     "p_train": 0.0911,
      "n_train": 322,
      "r_test": 0.4445,
      "p_test": 0.0,
@@ -620,7 +620,7 @@
      "label": "Volatility picking up (5-day vs 20-day)",
      "target": "high_end",
      "kind": "tail",
-     "lo": 1.2537323081703167,
+     "lo": 1.2537258108144855,
      "hi": null,
      "r_train": 0.0824,
      "p_train": 0.3045,
@@ -637,7 +637,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 0.6357811401620174,
+     "hi": 0.6357667221836694,
      "r_train": -0.0259,
      "p_train": 0.7468,
      "n_train": 65,
@@ -676,8 +676,8 @@
      "holds": true,
      "top_rate": 0.2608695652173913,
      "bottom_rate": 0.09782608695652174,
-     "top_mean": 0.005466475165732229,
-     "bottom_mean": 0.0020994184027687797,
+     "top_mean": 0.0054664824228131,
+     "bottom_mean": 0.0020994639059530727,
      "text": "When previous day's volume vs normal was high, SPY's moves to Wednesday ran bigger than usual, in both directions. It rose past one expected move 26% of the time in the top fifth of readings vs 10% in the bottom fifth."
     },
     {
@@ -741,8 +741,8 @@
      "holds": true,
      "top_rate": 0.30434782608695654,
      "bottom_rate": 0.06521739130434782,
-     "top_mean": 0.00641025205569541,
-     "bottom_mean": 0.003264442218414316,
+     "top_mean": 0.0064102742794313414,
+     "bottom_mean": 0.003264445053244427,
      "text": "When previous day's trading range vs normal was high, SPY's moves to Wednesday ran bigger than usual, in both directions. It rose past one expected move 30% of the time in the top fifth of readings vs 7% in the bottom fifth."
     },
     {
@@ -750,7 +750,7 @@
      "label": "Previous day's trading range vs normal",
      "target": "high_end",
      "kind": "tail",
-     "lo": 1.3531605743881092,
+     "lo": 1.3531605743881086,
      "hi": null,
      "r_train": 0.1264,
      "p_train": 0.1155,
@@ -767,7 +767,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 0.6506453310779446,
+     "hi": 0.6506453310779429,
      "r_train": -0.0088,
      "p_train": 0.9127,
      "n_train": 65,
@@ -810,7 +810,7 @@
      "label": "Past week vs Nasdaq-100",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.007523723954085252,
+     "lo": 0.007524162345126943,
      "hi": null,
      "r_train": -0.1337,
      "p_train": 0.0959,
@@ -827,7 +827,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.009315928665633466,
+     "hi": -0.00931626726111987,
      "r_train": -0.0386,
      "p_train": 0.6306,
      "n_train": 65,
@@ -866,8 +866,8 @@
      "holds": true,
      "top_rate": 0.10869565217391304,
      "bottom_rate": 0.2826086956521739,
-     "top_mean": -0.0006817440841322891,
-     "bottom_mean": 0.007550482175193582,
+     "top_mean": -0.0006817420696354902,
+     "bottom_mean": 0.007550475428218952,
      "text": "When Nasdaq-100 (QQQ) past week was low, SPY's moves to Wednesday ran bigger than usual, in both directions. It rose past one expected move 28% of the time in the bottom fifth of readings vs 11% in the top fifth."
     },
     {
@@ -875,7 +875,7 @@
      "label": "Nasdaq-100 (QQQ) past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.022398865121624124,
+     "lo": 0.022398926202119054,
      "hi": null,
      "r_train": -0.1274,
      "p_train": 0.1124,
@@ -892,7 +892,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.016380210105012318,
+     "hi": -0.016380707845451446,
      "r_train": 0.1421,
      "p_train": 0.0768,
      "n_train": 65,
@@ -931,8 +931,8 @@
      "holds": true,
      "top_rate": 0.10869565217391304,
      "bottom_rate": 0.29347826086956524,
-     "top_mean": 0.0005691152512123316,
-     "bottom_mean": 0.008302378123755812,
+     "top_mean": 0.000569120454868643,
+     "bottom_mean": 0.008302372254060789,
      "text": "When chip stocks (SMH) past week was low, SPY's moves to Wednesday ran bigger than usual, in both directions. It rose past one expected move 29% of the time in the bottom fifth of readings vs 11% in the top fifth."
     },
     {
@@ -940,7 +940,7 @@
      "label": "Chip stocks (SMH) past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.031621315854242,
+     "lo": 0.03162141203696708,
      "hi": null,
      "r_train": -0.0811,
      "p_train": 0.3123,
@@ -996,8 +996,8 @@
      "holds": true,
      "top_rate": 0.06521739130434782,
      "bottom_rate": 0.2391304347826087,
-     "top_mean": 0.0004182432143617173,
-     "bottom_mean": 0.006000132082006211,
+     "top_mean": 0.00041823218596583116,
+     "bottom_mean": 0.006000096702578589,
      "text": "When peer stocks' previous day was low, SPY's moves to Wednesday ran bigger than usual, in both directions. It rose past one expected move 24% of the time in the bottom fifth of readings vs 7% in the top fifth."
     },
     {
@@ -1005,7 +1005,7 @@
      "label": "Peer stocks' previous day",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.009154240564610755,
+     "lo": 0.009154030260990726,
      "hi": null,
      "r_train": -0.0751,
      "p_train": 0.3494,
@@ -1022,7 +1022,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.008219733811105655,
+     "hi": -0.008219739058704514,
      "r_train": 0.0523,
      "p_train": 0.5151,
      "n_train": 65,
@@ -1061,8 +1061,8 @@
      "holds": true,
      "top_rate": 0.08695652173913043,
      "bottom_rate": 0.33695652173913043,
-     "top_mean": -0.00031338347547617214,
-     "bottom_mean": 0.009603248810413764,
+     "top_mean": -0.00031339055917894385,
+     "bottom_mean": 0.009603244503362359,
      "text": "When peer stocks' past week was low, SPY's moves to Wednesday ran bigger than usual, in both directions. It rose past one expected move 34% of the time in the bottom fifth of readings vs 9% in the top fifth."
     },
     {
@@ -1070,7 +1070,7 @@
      "label": "Peer stocks' past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.01894222527335059,
+     "lo": 0.01894249932900816,
      "hi": null,
      "r_train": -0.1013,
      "p_train": 0.2068,
@@ -1087,7 +1087,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.016118466221139938,
+     "hi": -0.016118555911122986,
      "r_train": 0.2399,
      "p_train": 0.0028,
      "n_train": 65,
@@ -1112,8 +1112,8 @@
      "holds": true,
      "top_rate": 0.20652173913043478,
      "bottom_rate": 0.16304347826086957,
-     "top_mean": 0.007658160866703169,
-     "bottom_mean": 0.001324034784007864,
+     "top_mean": 0.007658161070003555,
+     "bottom_mean": 0.0013240405341546537,
      "text": "When VIX level was high, SPY rose further by Wednesday: averaging +0.77% in the top fifth of readings vs +0.13% in the bottom fifth. It rose past one expected move 21% vs 16% of the time."
     },
     {
@@ -1191,8 +1191,8 @@
      "holds": true,
      "top_rate": 0.32608695652173914,
      "bottom_rate": 0.08695652173913043,
-     "top_mean": 0.00817386127170183,
-     "bottom_mean": 0.0008383290688455596,
+     "top_mean": 0.008173854520570395,
+     "bottom_mean": 0.0008383502126875992,
      "text": "When VIX change over the past week was high, SPY's moves to Wednesday ran bigger than usual, in both directions. It rose past one expected move 33% of the time in the top fifth of readings vs 9% in the bottom fifth."
     },
     {
@@ -1256,8 +1256,8 @@
      "holds": true,
      "top_rate": 0.29347826086956524,
      "bottom_rate": 0.09782608695652174,
-     "top_mean": 0.007983684722767826,
-     "bottom_mean": 0.0013521908407079437,
+     "top_mean": 0.007983674623453518,
+     "bottom_mean": 0.0013521975652104588,
      "text": "When short-term fear vs 30-day (VIX9D \u00f7 VIX) was high, SPY's moves to Wednesday ran bigger than usual, in both directions. It rose past one expected move 29% of the time in the top fifth of readings vs 10% in the bottom fifth."
     },
     {
@@ -1745,117 +1745,117 @@
     "vix_term:size"
    ],
    "suggestion": {
-    "sigma_pct": 2.879,
-    "move_pct": 4.585,
-    "target_rate": 0.12,
+    "sigma_pct": 3.007,
+    "move_pct": 4.495,
+    "target_rate": 0.121,
     "base_target_rate": 0.15,
     "lookalike": {
      "calls": {
       "beats_chance": true,
       "p": 0.005,
       "base_rate": 18.6,
-      "rate_now": 26.0,
-      "lookalikes_assigned": 3,
-      "as_of": "2026-12-09",
-      "ratio": 1.25,
+      "rate_now": 38.0,
+      "lookalikes_assigned": 2,
+      "as_of": "2026-12-10",
+      "ratio": 1.24,
       "applied": true,
       "group": "Lookalikes most often assigned",
-      "group_rate": 24.7,
-      "group_trades": 158
+      "group_rate": 24.5,
+      "group_trades": 159
      },
      "puts": {
       "beats_chance": false,
-      "p": 0.5622,
+      "p": 0.5274,
       "base_rate": 17.2,
       "rate_now": 14.0,
       "lookalikes_assigned": 0,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "ratio": 1.0,
       "applied": false
      }
     },
-    "n_sample": 50,
+    "n_sample": 52,
     "conditioned_on": [
      "Distance above 20-day average is low now",
-     "Previous day's trading range vs normal is in the middle now"
+     "Previous day's trading range vs normal is high now"
     ],
     "exceed_table": [
      {
       "move_pct": 0.5,
-      "rate": 0.62
+      "rate": 0.6153846153846154
      },
      {
       "move_pct": 1,
-      "rate": 0.56
+      "rate": 0.4807692307692308
      },
      {
       "move_pct": 1.5,
-      "rate": 0.46
+      "rate": 0.4423076923076923
      },
      {
       "move_pct": 2,
-      "rate": 0.4
+      "rate": 0.4230769230769231
      },
      {
       "move_pct": 2.5,
-      "rate": 0.34
+      "rate": 0.3269230769230769
      },
      {
       "move_pct": 3,
-      "rate": 0.26
+      "rate": 0.28846153846153844
      },
      {
       "move_pct": 4,
-      "rate": 0.2
+      "rate": 0.17307692307692307
      },
      {
       "move_pct": 5,
-      "rate": 0.06
+      "rate": 0.09615384615384616
      },
      {
       "move_pct": 6,
-      "rate": 0.04
+      "rate": 0.038461538461538464
      }
     ],
-    "put_move_pct": 0.633,
+    "put_move_pct": 1.927,
     "put_target_rate": 0.25,
     "put_base_target_rate": 0.25,
     "put_exceed_table": [
      {
       "move_pct": 0.5,
-      "rate": 0.26
+      "rate": 0.36538461538461536
      },
      {
       "move_pct": 1,
-      "rate": 0.24
+      "rate": 0.34615384615384615
      },
      {
       "move_pct": 1.5,
-      "rate": 0.22
+      "rate": 0.28846153846153844
      },
      {
       "move_pct": 2,
-      "rate": 0.18
+      "rate": 0.23076923076923078
      },
      {
       "move_pct": 2.5,
-      "rate": 0.12
+      "rate": 0.17307692307692307
      },
      {
       "move_pct": 3,
-      "rate": 0.08
+      "rate": 0.1346153846153846
      },
      {
       "move_pct": 4,
-      "rate": 0.04
+      "rate": 0.1346153846153846
      },
      {
       "move_pct": 5,
-      "rate": 0.04
+      "rate": 0.09615384615384616
      },
      {
       "move_pct": 6,
-      "rate": 0.02
+      "rate": 0.07692307692307693
      }
     ]
    },
@@ -1874,7 +1874,7 @@
     "pairs_of": 231,
     "first": "2017-01-23",
     "last": "2026-11-30",
-    "mean_ret": 0.002374608466592849,
+    "mean_ret": 0.0023746175819381464,
     "up_rate": 0.5902004454342984,
     "beyond_1_move": 0.1915367483296214
    },
@@ -1884,8 +1884,8 @@
      "label": "Opening gap on the sell day",
      "target": "direction",
      "kind": "rank",
-     "r_train": 0.0846,
-     "p_train": 0.1346,
+     "r_train": 0.0845,
+     "p_train": 0.135,
      "n_train": 314,
      "r_test": -0.1037,
      "p_test": 0.2319,
@@ -1899,7 +1899,7 @@
      "target": "size",
      "kind": "rank",
      "r_train": -0.0189,
-     "p_train": 0.7395,
+     "p_train": 0.7393,
      "n_train": 314,
      "r_test": 0.1634,
      "p_test": 0.0581,
@@ -1912,7 +1912,7 @@
      "label": "Opening gap on the sell day",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.004596609755698911,
+     "lo": 0.004596635675250927,
      "hi": null,
      "r_train": 0.0327,
      "p_train": 0.6883,
@@ -1929,7 +1929,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.003500298704803195,
+     "hi": -0.0035005310305071813,
      "r_train": -0.0584,
      "p_train": 0.4738,
      "n_train": 63,
@@ -1945,7 +1945,7 @@
      "target": "direction",
      "kind": "rank",
      "r_train": 0.01,
-     "p_train": 0.8597,
+     "p_train": 0.8605,
      "n_train": 314,
      "r_test": -0.0401,
      "p_test": 0.6451,
@@ -1958,8 +1958,8 @@
      "label": "Previous day's move",
      "target": "size",
      "kind": "rank",
-     "r_train": -0.1042,
-     "p_train": 0.0652,
+     "r_train": -0.1041,
+     "p_train": 0.0654,
      "n_train": 314,
      "r_test": -0.2251,
      "p_test": 0.0085,
@@ -1972,7 +1972,7 @@
      "label": "Previous day's move",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.008459438976198807,
+     "lo": 0.008459310399196961,
      "hi": null,
      "r_train": -0.1319,
      "p_train": 0.1056,
@@ -1989,7 +1989,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.006477007921772038,
+     "hi": -0.006477309666443287,
      "r_train": 0.0168,
      "p_train": 0.8371,
      "n_train": 63,
@@ -2028,8 +2028,8 @@
      "holds": true,
      "top_rate": 0.1111111111111111,
      "bottom_rate": 0.28888888888888886,
-     "top_mean": 0.0005961597392591118,
-     "bottom_mean": 0.005785528168604419,
+     "top_mean": 0.0005962194364544901,
+     "bottom_mean": 0.0057855306679686636,
      "text": "When past week's move was low, SPY's moves to Friday ran bigger than usual, in both directions. It rose past one expected move 29% of the time in the bottom fifth of readings vs 11% in the top fifth."
     },
     {
@@ -2037,7 +2037,7 @@
      "label": "Past week's move",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.01702793796076283,
+     "lo": 0.017028110550604224,
      "hi": null,
      "r_train": -0.1168,
      "p_train": 0.1517,
@@ -2054,7 +2054,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.012233252446611397,
+     "hi": -0.012233227516079581,
      "r_train": 0.0534,
      "p_train": 0.512,
      "n_train": 63,
@@ -2097,7 +2097,7 @@
      "label": "Past month's move",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.04488050485635982,
+     "lo": 0.04488017917614791,
      "hi": null,
      "r_train": 0.0224,
      "p_train": 0.7829,
@@ -2114,7 +2114,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.017591504790519626,
+     "hi": -0.01759158599371546,
      "r_train": 0.0075,
      "p_train": 0.9264,
      "n_train": 63,
@@ -2157,7 +2157,7 @@
      "label": "RSI (14-day)",
      "target": "high_end",
      "kind": "tail",
-     "lo": 66.8911833734067,
+     "lo": 66.8913744849622,
      "hi": null,
      "r_train": 0.0428,
      "p_train": 0.5993,
@@ -2174,7 +2174,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 45.12608059956574,
+     "hi": 45.1262365505624,
      "r_train": 0.0547,
      "p_train": 0.502,
      "n_train": 63,
@@ -2213,8 +2213,8 @@
      "holds": true,
      "top_rate": 0.15555555555555556,
      "bottom_rate": 0.24444444444444444,
-     "top_mean": 0.005188905583252014,
-     "bottom_mean": 0.003083106767807342,
+     "top_mean": 0.005188947826518081,
+     "bottom_mean": 0.003083108543609534,
      "text": "When distance above 20-day average was low, SPY's moves to Friday ran bigger than usual, in both directions. It rose past one expected move 24% of the time in the bottom fifth of readings vs 16% in the top fifth."
     },
     {
@@ -2222,7 +2222,7 @@
      "label": "Distance above 20-day average",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.022484077534618185,
+     "lo": 0.022483974837248465,
      "hi": null,
      "r_train": 0.0273,
      "p_train": 0.738,
@@ -2239,7 +2239,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.012557850352706778,
+     "hi": -0.012557774251453657,
      "r_train": -0.0808,
      "p_train": 0.3217,
      "n_train": 63,
@@ -2282,7 +2282,7 @@
      "label": "Distance above 50-day average",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.039016738378237784,
+     "lo": 0.039016758076286226,
      "hi": null,
      "r_train": -0.1193,
      "p_train": 0.1463,
@@ -2299,7 +2299,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.010634706154434003,
+     "hi": -0.01063489686840946,
      "r_train": -0.0485,
      "p_train": 0.5546,
      "n_train": 62,
@@ -2317,8 +2317,8 @@
      "r_train": -0.0029,
      "p_train": 0.9596,
      "n_train": 314,
-     "r_test": 0.1295,
-     "p_test": 0.1345,
+     "r_test": 0.1293,
+     "p_test": 0.1351,
      "n_test": 135,
      "found": false,
      "holds": false
@@ -2331,8 +2331,8 @@
      "r_train": -0.152,
      "p_train": 0.0069,
      "n_train": 314,
-     "r_test": -0.1152,
-     "p_test": 0.1836,
+     "r_test": -0.1151,
+     "p_test": 0.184,
      "n_test": 135,
      "found": true,
      "holds": false
@@ -2342,7 +2342,7 @@
      "label": "Recent volatility (20-day)",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.2154393392647417,
+     "lo": 0.21543949036014984,
      "hi": null,
      "r_train": -0.1101,
      "p_train": 0.1767,
@@ -2359,7 +2359,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 0.07958501035516687,
+     "hi": 0.079585153125039,
      "r_train": 0.1,
      "p_train": 0.2198,
      "n_train": 63,
@@ -2375,7 +2375,7 @@
      "target": "direction",
      "kind": "rank",
      "r_train": -0.0141,
-     "p_train": 0.8035,
+     "p_train": 0.8038,
      "n_train": 314,
      "r_test": -0.0176,
      "p_test": 0.8394,
@@ -2389,7 +2389,7 @@
      "target": "size",
      "kind": "rank",
      "r_train": 0.0469,
-     "p_train": 0.4081,
+     "p_train": 0.4079,
      "n_train": 314,
      "r_test": 0.2615,
      "p_test": 0.0021,
@@ -2402,7 +2402,7 @@
      "label": "Volatility picking up (5-day vs 20-day)",
      "target": "high_end",
      "kind": "tail",
-     "lo": 1.266684432297765,
+     "lo": 1.2666814243275337,
      "hi": null,
      "r_train": 0.0004,
      "p_train": 0.9957,
@@ -2419,7 +2419,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 0.6365670993464199,
+     "hi": 0.6365566336021485,
      "r_train": 0.0255,
      "p_train": 0.7545,
      "n_train": 63,
@@ -2458,8 +2458,8 @@
      "holds": true,
      "top_rate": 0.2111111111111111,
      "bottom_rate": 0.14444444444444443,
-     "top_mean": 0.002427677110316067,
-     "bottom_mean": 0.003783678052954937,
+     "top_mean": 0.002427697353006587,
+     "bottom_mean": 0.0037837302815690644,
      "text": "When previous day's volume vs normal was high, SPY's moves to Friday ran bigger than usual, in both directions. It rose past one expected move 21% of the time in the top fifth of readings vs 14% in the bottom fifth."
     },
     {
@@ -2523,8 +2523,8 @@
      "holds": true,
      "top_rate": 0.25555555555555554,
      "bottom_rate": 0.1,
-     "top_mean": 0.005050440748482038,
-     "bottom_mean": 0.0031852334711352107,
+     "top_mean": 0.005050457698753504,
+     "bottom_mean": 0.0031852415565513546,
      "text": "When previous day's trading range vs normal was high, SPY's moves to Friday ran bigger than usual, in both directions. It rose past one expected move 26% of the time in the top fifth of readings vs 10% in the bottom fifth."
     },
     {
@@ -2532,7 +2532,7 @@
      "label": "Previous day's trading range vs normal",
      "target": "high_end",
      "kind": "tail",
-     "lo": 1.3698251416967455,
+     "lo": 1.369825141696751,
      "hi": null,
      "r_train": 0.1265,
      "p_train": 0.1204,
@@ -2549,7 +2549,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 0.6506805039498034,
+     "hi": 0.6506805039498023,
      "r_train": 0.0006,
      "p_train": 0.9944,
      "n_train": 63,
@@ -2592,7 +2592,7 @@
      "label": "Past week vs Nasdaq-100",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.007383038323873861,
+     "lo": 0.007383232081370574,
      "hi": null,
      "r_train": -0.1216,
      "p_train": 0.1356,
@@ -2609,7 +2609,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.009152515148922413,
+     "hi": -0.009152738160518004,
      "r_train": -0.0213,
      "p_train": 0.7937,
      "n_train": 63,
@@ -2652,7 +2652,7 @@
      "label": "Nasdaq-100 (QQQ) past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.0223829404885743,
+     "lo": 0.022382793797552435,
      "hi": null,
      "r_train": -0.1298,
      "p_train": 0.1111,
@@ -2669,7 +2669,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.016340026878121684,
+     "hi": -0.016340345835967284,
      "r_train": -0.0137,
      "p_train": 0.8663,
      "n_train": 63,
@@ -2712,7 +2712,7 @@
      "label": "Chip stocks (SMH) past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.03128613110129686,
+     "lo": 0.031286124714025344,
      "hi": null,
      "r_train": -0.1024,
      "p_train": 0.209,
@@ -2772,7 +2772,7 @@
      "label": "Peer stocks' previous day",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.00909352613660969,
+     "lo": 0.009093564034121546,
      "hi": null,
      "r_train": -0.0515,
      "p_train": 0.5271,
@@ -2789,7 +2789,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.007962204483189664,
+     "hi": -0.007961936452464598,
      "r_train": -0.0742,
      "p_train": 0.3627,
      "n_train": 63,
@@ -2828,8 +2828,8 @@
      "holds": true,
      "top_rate": 0.1111111111111111,
      "bottom_rate": 0.3,
-     "top_mean": 0.0002996888238713111,
-     "bottom_mean": 0.005821336692556902,
+     "top_mean": 0.00029974444039953467,
+     "bottom_mean": 0.0058213619391263415,
      "text": "When peer stocks' past week was low, SPY's moves to Friday ran bigger than usual, in both directions. It rose past one expected move 30% of the time in the bottom fifth of readings vs 11% in the top fifth."
     },
     {
@@ -2837,7 +2837,7 @@
      "label": "Peer stocks' past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.018735707446645142,
+     "lo": 0.018735659154824523,
      "hi": null,
      "r_train": -0.1053,
      "p_train": 0.1963,
@@ -2854,7 +2854,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.014708911294036774,
+     "hi": -0.014708879405440144,
      "r_train": 0.0531,
      "p_train": 0.515,
      "n_train": 63,
@@ -3486,8 +3486,8 @@
     "peers_5d:size"
    ],
    "suggestion": {
-    "sigma_pct": 3.717,
-    "move_pct": 4.693,
+    "sigma_pct": 3.882,
+    "move_pct": 5.827,
     "target_rate": 0.15,
     "base_target_rate": 0.15,
     "lookalike": {
@@ -3495,9 +3495,9 @@
       "beats_chance": true,
       "p": 0.0448,
       "base_rate": 19.6,
-      "rate_now": 26.0,
+      "rate_now": 32.0,
       "lookalikes_assigned": 2,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "ratio": 1.04,
       "applied": false,
       "group": "Lookalikes most often assigned",
@@ -3508,9 +3508,9 @@
       "beats_chance": false,
       "p": 0.0597,
       "base_rate": 18.8,
-      "rate_now": 32.0,
-      "lookalikes_assigned": 3,
-      "as_of": "2026-12-09",
+      "rate_now": 22.0,
+      "lookalikes_assigned": 2,
+      "as_of": "2026-12-10",
       "ratio": 1.0,
       "applied": false
      }
@@ -3518,85 +3518,85 @@
     "n_sample": 50,
     "conditioned_on": [
      "Distance above 20-day average is low now",
-     "Peer stocks' past week is in the middle now"
+     "Peer stocks' past week is low now"
     ],
     "exceed_table": [
      {
       "move_pct": 0.5,
-      "rate": 0.42
+      "rate": 0.58
      },
      {
       "move_pct": 1,
-      "rate": 0.36
+      "rate": 0.54
      },
      {
       "move_pct": 1.5,
-      "rate": 0.36
+      "rate": 0.48
      },
      {
       "move_pct": 2,
-      "rate": 0.3
+      "rate": 0.44
      },
      {
       "move_pct": 2.5,
-      "rate": 0.24
+      "rate": 0.42
      },
      {
       "move_pct": 3,
-      "rate": 0.2
+      "rate": 0.42
      },
      {
       "move_pct": 4,
-      "rate": 0.16
+      "rate": 0.32
      },
      {
       "move_pct": 5,
-      "rate": 0.16
+      "rate": 0.22
      },
      {
       "move_pct": 6,
-      "rate": 0.08
+      "rate": 0.14
      }
     ],
-    "put_move_pct": 3.716,
+    "put_move_pct": 1.433,
     "put_target_rate": 0.25,
     "put_base_target_rate": 0.25,
     "put_exceed_table": [
      {
       "move_pct": 0.5,
-      "rate": 0.54
+      "rate": 0.34
      },
      {
       "move_pct": 1,
-      "rate": 0.48
+      "rate": 0.3
      },
      {
       "move_pct": 1.5,
-      "rate": 0.46
+      "rate": 0.24
      },
      {
       "move_pct": 2,
-      "rate": 0.36
-     },
-     {
-      "move_pct": 2.5,
-      "rate": 0.3
-     },
-     {
-      "move_pct": 3,
-      "rate": 0.3
-     },
-     {
-      "move_pct": 4,
       "rate": 0.22
      },
      {
-      "move_pct": 5,
+      "move_pct": 2.5,
       "rate": 0.18
      },
      {
+      "move_pct": 3,
+      "rate": 0.16
+     },
+     {
+      "move_pct": 4,
+      "rate": 0.08
+     },
+     {
+      "move_pct": 5,
+      "rate": 0.04
+     },
+     {
       "move_pct": 6,
-      "rate": 0.14
+      "rate": 0.04
      }
     ]
    },
@@ -3615,8 +3615,8 @@
     "pairs_of": 231,
     "first": "2017-01-17",
     "last": "2026-12-08",
-    "mean_ret": 0.0006724858395768488,
-    "up_rate": 0.5612648221343873,
+    "mean_ret": 0.000672477235012201,
+    "up_rate": 0.5632411067193676,
     "beyond_1_move": 0.15612648221343872
    },
    "tests": [
@@ -3626,7 +3626,7 @@
      "target": "direction",
      "kind": "rank",
      "r_train": -0.0453,
-     "p_train": 0.3957,
+     "p_train": 0.3954,
      "n_train": 354,
      "r_test": 0.0157,
      "p_test": 0.8483,
@@ -3639,8 +3639,8 @@
      "label": "Opening gap on the sell day",
      "target": "size",
      "kind": "rank",
-     "r_train": -0.0564,
-     "p_train": 0.29,
+     "r_train": -0.0565,
+     "p_train": 0.2892,
      "n_train": 354,
      "r_test": -0.0171,
      "p_test": 0.8346,
@@ -3653,10 +3653,10 @@
      "label": "Opening gap on the sell day",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.004284532167552561,
+     "lo": 0.004284279287225128,
      "hi": null,
-     "r_train": -0.0366,
-     "p_train": 0.6336,
+     "r_train": -0.0365,
+     "p_train": 0.6345,
      "n_train": 71,
      "r_test": 0.1857,
      "p_test": 0.2252,
@@ -3670,7 +3670,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.0031441107623453755,
+     "hi": -0.003144028994814052,
      "r_train": -0.1187,
      "p_train": 0.1219,
      "n_train": 71,
@@ -3685,8 +3685,8 @@
      "label": "Previous day's move",
      "target": "direction",
      "kind": "rank",
-     "r_train": -0.0573,
-     "p_train": 0.2823,
+     "r_train": -0.0574,
+     "p_train": 0.2813,
      "n_train": 354,
      "r_test": -0.0645,
      "p_test": 0.4308,
@@ -3699,8 +3699,8 @@
      "label": "Previous day's move",
      "target": "size",
      "kind": "rank",
-     "r_train": -0.1347,
-     "p_train": 0.0111,
+     "r_train": -0.1349,
+     "p_train": 0.011,
      "n_train": 354,
      "r_test": 0.0678,
      "p_test": 0.4072,
@@ -3713,7 +3713,7 @@
      "label": "Previous day's move",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.00775196957332307,
+     "lo": 0.007752166668168137,
      "hi": null,
      "r_train": -0.056,
      "p_train": 0.4656,
@@ -3730,7 +3730,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.004359520602452126,
+     "hi": -0.0043595195770770746,
      "r_train": 0.1644,
      "p_train": 0.0322,
      "n_train": 71,
@@ -3773,7 +3773,7 @@
      "label": "Past week's move",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.018118137836009636,
+     "lo": 0.018117720823679902,
      "hi": null,
      "r_train": -0.1757,
      "p_train": 0.022,
@@ -3790,7 +3790,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.012050889846731926,
+     "hi": -0.012050890974107097,
      "r_train": 0.1255,
      "p_train": 0.1021,
      "n_train": 71,
@@ -3820,7 +3820,7 @@
      "target": "size",
      "kind": "rank",
      "r_train": -0.0807,
-     "p_train": 0.1296,
+     "p_train": 0.1298,
      "n_train": 354,
      "r_test": -0.0195,
      "p_test": 0.8116,
@@ -3833,7 +3833,7 @@
      "label": "Past month's move",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.04418373989540184,
+     "lo": 0.044183894449575524,
      "hi": null,
      "r_train": -0.0912,
      "p_train": 0.2345,
@@ -3850,9 +3850,9 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.0202054226860274,
-     "r_train": 0.0702,
-     "p_train": 0.3602,
+     "hi": -0.020205172282931474,
+     "r_train": 0.0703,
+     "p_train": 0.3595,
      "n_train": 71,
      "r_test": 0.2243,
      "p_test": 0.0995,
@@ -3893,7 +3893,7 @@
      "label": "RSI (14-day)",
      "target": "high_end",
      "kind": "tail",
-     "lo": 66.83739303375704,
+     "lo": 66.83748258260174,
      "hi": null,
      "r_train": -0.0381,
      "p_train": 0.6198,
@@ -3910,7 +3910,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 46.156849318706136,
+     "hi": 46.156857547408,
      "r_train": 0.0632,
      "p_train": 0.4105,
      "n_train": 71,
@@ -3949,8 +3949,8 @@
      "holds": true,
      "top_rate": 0.11764705882352941,
      "bottom_rate": 0.18627450980392157,
-     "top_mean": 0.0004035571620574556,
-     "bottom_mean": 0.0036801752395278333,
+     "top_mean": 0.0004035360237350462,
+     "bottom_mean": 0.0036801849279879135,
      "text": "When distance above 20-day average was low, SPY's moves to Wednesday ran bigger than usual, in both directions. It rose past one expected move 19% of the time in the bottom fifth of readings vs 12% in the top fifth."
     },
     {
@@ -3958,7 +3958,7 @@
      "label": "Distance above 20-day average",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.02286656262969813,
+     "lo": 0.022866598821842922,
      "hi": null,
      "r_train": -0.056,
      "p_train": 0.4656,
@@ -3975,7 +3975,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.009688932207908289,
+     "hi": -0.009689152287361261,
      "r_train": 0.0942,
      "p_train": 0.2196,
      "n_train": 71,
@@ -4005,7 +4005,7 @@
      "target": "size",
      "kind": "rank",
      "r_train": -0.0631,
-     "p_train": 0.2406,
+     "p_train": 0.2408,
      "n_train": 348,
      "r_test": -0.0503,
      "p_test": 0.5387,
@@ -4018,7 +4018,7 @@
      "label": "Distance above 50-day average",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.04034270535721518,
+     "lo": 0.040342887596387024,
      "hi": null,
      "r_train": 0.01,
      "p_train": 0.8974,
@@ -4035,9 +4035,9 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.01302343079881278,
-     "r_train": 0.0625,
-     "p_train": 0.419,
+     "hi": -0.01302338139289427,
+     "r_train": 0.0626,
+     "p_train": 0.4182,
      "n_train": 70,
      "r_test": 0.1855,
      "p_test": 0.1499,
@@ -4064,8 +4064,8 @@
      "label": "Recent volatility (20-day)",
      "target": "size",
      "kind": "rank",
-     "r_train": -0.043,
-     "p_train": 0.4197,
+     "r_train": -0.0431,
+     "p_train": 0.4191,
      "n_train": 354,
      "r_test": -0.3361,
      "p_test": 0.0,
@@ -4078,10 +4078,10 @@
      "label": "Recent volatility (20-day)",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.21600845756996934,
+     "lo": 0.21600873306382457,
      "hi": null,
-     "r_train": -0.0924,
-     "p_train": 0.2285,
+     "r_train": -0.0923,
+     "p_train": 0.229,
      "n_train": 71,
      "r_test": null,
      "p_test": null,
@@ -4095,7 +4095,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 0.07909535352216558,
+     "hi": 0.0790958347592606,
      "r_train": -0.0158,
      "p_train": 0.8371,
      "n_train": 71,
@@ -4124,7 +4124,7 @@
      "label": "Volatility picking up (5-day vs 20-day)",
      "target": "size",
      "kind": "rank",
-     "r_train": 0.1726,
+     "r_train": 0.1725,
      "p_train": 0.0011,
      "n_train": 354,
      "r_test": 0.1806,
@@ -4134,8 +4134,8 @@
      "holds": true,
      "top_rate": 0.18627450980392157,
      "bottom_rate": 0.049019607843137254,
-     "top_mean": 0.0008752917864815055,
-     "bottom_mean": -0.0009908227034132809,
+     "top_mean": 0.0008753241901100581,
+     "bottom_mean": -0.0009908727594291676,
      "text": "When volatility picking up (5-day vs 20-day) was high, SPY's moves to Wednesday ran bigger than usual, in both directions. It rose past one expected move 19% of the time in the top fifth of readings vs 5% in the bottom fifth."
     },
     {
@@ -4143,10 +4143,10 @@
      "label": "Volatility picking up (5-day vs 20-day)",
      "target": "high_end",
      "kind": "tail",
-     "lo": 1.2436474787511609,
+     "lo": 1.2436488103059107,
      "hi": null,
-     "r_train": 0.1013,
-     "p_train": 0.1869,
+     "r_train": 0.1014,
+     "p_train": 0.1865,
      "n_train": 71,
      "r_test": 0.0421,
      "p_test": 0.7008,
@@ -4160,7 +4160,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 0.5989073323313623,
+     "hi": 0.5988899012537658,
      "r_train": -0.1084,
      "p_train": 0.1576,
      "n_train": 71,
@@ -4199,8 +4199,8 @@
      "holds": true,
      "top_rate": 0.16666666666666666,
      "bottom_rate": 0.09803921568627451,
-     "top_mean": 0.0011148638696292267,
-     "bottom_mean": -0.0003405734064284419,
+     "top_mean": 0.0011148915963467706,
+     "bottom_mean": -0.0003406168142234278,
      "text": "When previous day's volume vs normal was high, SPY's moves to Wednesday ran bigger than usual, in both directions. It rose past one expected move 17% of the time in the top fifth of readings vs 10% in the bottom fifth."
     },
     {
@@ -4264,8 +4264,8 @@
      "holds": true,
      "top_rate": 0.17647058823529413,
      "bottom_rate": 0.10784313725490197,
-     "top_mean": 0.0013055170061859517,
-     "bottom_mean": 0.0009283513078845147,
+     "top_mean": 0.0013055682021377018,
+     "bottom_mean": 0.0009283212825534011,
      "text": "When previous day's trading range vs normal was high, SPY's moves to Wednesday ran bigger than usual, in both directions. It rose past one expected move 18% of the time in the top fifth of readings vs 11% in the bottom fifth."
     },
     {
@@ -4273,7 +4273,7 @@
      "label": "Previous day's trading range vs normal",
      "target": "high_end",
      "kind": "tail",
-     "lo": 1.2211213911667758,
+     "lo": 1.2211213911667766,
      "hi": null,
      "r_train": 0.0271,
      "p_train": 0.7238,
@@ -4290,7 +4290,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 0.5759082581744204,
+     "hi": 0.5759082581744173,
      "r_train": -0.0253,
      "p_train": 0.7413,
      "n_train": 71,
@@ -4306,7 +4306,7 @@
      "target": "direction",
      "kind": "rank",
      "r_train": 0.0569,
-     "p_train": 0.2863,
+     "p_train": 0.286,
      "n_train": 354,
      "r_test": 0.0659,
      "p_test": 0.4204,
@@ -4319,8 +4319,8 @@
      "label": "Past week vs Nasdaq-100",
      "target": "size",
      "kind": "rank",
-     "r_train": 0.057,
-     "p_train": 0.2852,
+     "r_train": 0.0571,
+     "p_train": 0.2842,
      "n_train": 354,
      "r_test": 0.1435,
      "p_test": 0.0778,
@@ -4333,10 +4333,10 @@
      "label": "Past week vs Nasdaq-100",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.007101284530760888,
+     "lo": 0.00710110133082762,
      "hi": null,
-     "r_train": 0.0792,
-     "p_train": 0.3022,
+     "r_train": 0.0791,
+     "p_train": 0.3028,
      "n_train": 71,
      "r_test": 0.0326,
      "p_test": 0.76,
@@ -4350,7 +4350,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.010544759340130971,
+     "hi": -0.010544608084133067,
      "r_train": -0.0398,
      "p_train": 0.6043,
      "n_train": 71,
@@ -4379,7 +4379,7 @@
      "label": "Nasdaq-100 (QQQ) past week",
      "target": "size",
      "kind": "rank",
-     "r_train": -0.156,
+     "r_train": -0.1559,
      "p_train": 0.0032,
      "n_train": 354,
      "r_test": -0.1326,
@@ -4393,7 +4393,7 @@
      "label": "Nasdaq-100 (QQQ) past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.02547210443839707,
+     "lo": 0.025472039178393757,
      "hi": null,
      "r_train": -0.1333,
      "p_train": 0.0823,
@@ -4410,7 +4410,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.01847207747860244,
+     "hi": -0.018472073168358832,
      "r_train": 0.1431,
      "p_train": 0.0623,
      "n_train": 71,
@@ -4439,8 +4439,8 @@
      "label": "Chip stocks (SMH) past week",
      "target": "size",
      "kind": "rank",
-     "r_train": -0.1097,
-     "p_train": 0.0391,
+     "r_train": -0.1096,
+     "p_train": 0.0392,
      "n_train": 354,
      "r_test": -0.1509,
      "p_test": 0.0635,
@@ -4453,7 +4453,7 @@
      "label": "Chip stocks (SMH) past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.037015820396663006,
+     "lo": 0.03701581775514378,
      "hi": null,
      "r_train": -0.1175,
      "p_train": 0.1257,
@@ -4470,7 +4470,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.021928921726241186,
+     "hi": -0.02192907460249149,
      "r_train": -0.0388,
      "p_train": 0.6134,
      "n_train": 71,
@@ -4513,7 +4513,7 @@
      "label": "Peer stocks' previous day",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.009329048507068612,
+     "lo": 0.009329232611923291,
      "hi": null,
      "r_train": 0.0411,
      "p_train": 0.5926,
@@ -4530,7 +4530,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.005606725146761762,
+     "hi": -0.005606605111526922,
      "r_train": 0.1822,
      "p_train": 0.0176,
      "n_train": 71,
@@ -4559,7 +4559,7 @@
      "label": "Peer stocks' past week",
      "target": "size",
      "kind": "rank",
-     "r_train": -0.1905,
+     "r_train": -0.1904,
      "p_train": 0.0003,
      "n_train": 354,
      "r_test": -0.189,
@@ -4569,8 +4569,8 @@
      "holds": true,
      "top_rate": 0.06862745098039216,
      "bottom_rate": 0.16666666666666666,
-     "top_mean": -0.0019182353348978656,
-     "bottom_mean": 0.002448372172370086,
+     "top_mean": -0.00191828889325758,
+     "bottom_mean": 0.0024484012574925934,
      "text": "When peer stocks' past week was low, SPY's moves to Wednesday ran bigger than usual, in both directions. It rose past one expected move 17% of the time in the bottom fifth of readings vs 7% in the top fifth."
     },
     {
@@ -4578,7 +4578,7 @@
      "label": "Peer stocks' past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.019766736661596614,
+     "lo": 0.019766705150533477,
      "hi": null,
      "r_train": -0.165,
      "p_train": 0.0316,
@@ -4595,7 +4595,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.013695616730373996,
+     "hi": -0.013695639776562725,
      "r_train": 0.0605,
      "p_train": 0.4307,
      "n_train": 71,
@@ -4624,8 +4624,8 @@
      "label": "VIX level",
      "target": "size",
      "kind": "rank",
-     "r_train": 0.0852,
-     "p_train": 0.1097,
+     "r_train": 0.0851,
+     "p_train": 0.1099,
      "n_train": 354,
      "r_test": -0.08,
      "p_test": 0.3276,
@@ -4640,8 +4640,8 @@
      "kind": "tail",
      "lo": 24.775999832153325,
      "hi": null,
-     "r_train": 0.0017,
-     "p_train": 0.9819,
+     "r_train": 0.0018,
+     "p_train": 0.9809,
      "n_train": 71,
      "r_test": null,
      "p_test": null,
@@ -4760,8 +4760,8 @@
      "kind": "tail",
      "lo": 1.020601282937188,
      "hi": null,
-     "r_train": 0.0073,
-     "p_train": 0.9241,
+     "r_train": 0.0074,
+     "p_train": 0.923,
      "n_train": 71,
      "r_test": 0.0317,
      "p_test": 0.7883,
@@ -4805,7 +4805,7 @@
      "target": "size",
      "kind": "rank",
      "r_train": -0.1133,
-     "p_train": 0.033,
+     "p_train": 0.0331,
      "n_train": 354,
      "r_test": 0.0884,
      "p_test": 0.2792,
@@ -4836,8 +4836,8 @@
      "kind": "tail",
      "lo": null,
      "hi": -0.061399936676025384,
-     "r_train": 0.0397,
-     "p_train": 0.6052,
+     "r_train": 0.0398,
+     "p_train": 0.6043,
      "n_train": 71,
      "r_test": 0.2397,
      "p_test": 0.0246,
@@ -4864,8 +4864,8 @@
      "label": "US dollar index, past week",
      "target": "size",
      "kind": "rank",
-     "r_train": 0.0106,
-     "p_train": 0.842,
+     "r_train": 0.0107,
+     "p_train": 0.8416,
      "n_train": 354,
      "r_test": 0.1106,
      "p_test": 0.1753,
@@ -4896,8 +4896,8 @@
      "kind": "tail",
      "lo": null,
      "hi": -0.006472308482844524,
-     "r_train": -0.0071,
-     "p_train": 0.9261,
+     "r_train": -0.007,
+     "p_train": 0.9271,
      "n_train": 71,
      "r_test": -0.0261,
      "p_test": 0.8274,
@@ -4956,8 +4956,8 @@
      "kind": "tail",
      "lo": null,
      "hi": -0.03375784807928446,
-     "r_train": 0.1514,
-     "p_train": 0.0486,
+     "r_train": 0.1515,
+     "p_train": 0.0485,
      "n_train": 71,
      "r_test": 0.1077,
      "p_test": 0.3345,
@@ -5227,8 +5227,8 @@
     "peers_5d:size"
    ],
    "suggestion": {
-    "sigma_pct": 2.351,
-    "move_pct": 2.832,
+    "sigma_pct": 2.455,
+    "move_pct": 3.682,
     "target_rate": 0.1103,
     "base_target_rate": 0.15,
     "lookalike": {
@@ -5236,9 +5236,9 @@
       "beats_chance": true,
       "p": 0.005,
       "base_rate": 17.6,
-      "rate_now": 32.0,
+      "rate_now": 28.0,
       "lookalikes_assigned": 3,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "ratio": 1.36,
       "applied": true,
       "group": "Lookalikes most often assigned",
@@ -5247,97 +5247,97 @@
      },
      "puts": {
       "beats_chance": false,
-      "p": 0.2935,
+      "p": 0.2985,
       "base_rate": 19.6,
       "rate_now": 22.0,
-      "lookalikes_assigned": 2,
-      "as_of": "2026-12-09",
+      "lookalikes_assigned": 3,
+      "as_of": "2026-12-10",
       "ratio": 1.0,
       "applied": false
      }
     },
-    "n_sample": 57,
+    "n_sample": 55,
     "conditioned_on": [
      "Previous day's trading range vs normal is high now",
-     "Previous day's volume vs normal is low now"
+     "Previous day's volume vs normal is in the middle now"
     ],
     "exceed_table": [
      {
       "move_pct": 0.5,
-      "rate": 0.543859649122807
+      "rate": 0.509090909090909
      },
      {
       "move_pct": 1,
-      "rate": 0.40350877192982454
+      "rate": 0.43636363636363634
      },
      {
       "move_pct": 1.5,
-      "rate": 0.2982456140350877
+      "rate": 0.36363636363636365
      },
      {
       "move_pct": 2,
-      "rate": 0.19298245614035087
+      "rate": 0.3090909090909091
      },
      {
       "move_pct": 2.5,
-      "rate": 0.12280701754385964
+      "rate": 0.23636363636363636
      },
      {
       "move_pct": 3,
-      "rate": 0.10526315789473684
+      "rate": 0.2
      },
      {
       "move_pct": 4,
-      "rate": 0.05263157894736842
+      "rate": 0.05454545454545454
      },
      {
       "move_pct": 5,
-      "rate": 0.017543859649122806
+      "rate": 0.01818181818181818
      },
      {
       "move_pct": 6,
-      "rate": 0.017543859649122806
+      "rate": 0.01818181818181818
      }
     ],
-    "put_move_pct": 0.852,
+    "put_move_pct": 1.083,
     "put_target_rate": 0.25,
     "put_base_target_rate": 0.25,
     "put_exceed_table": [
      {
       "move_pct": 0.5,
-      "rate": 0.2807017543859649
+      "rate": 0.2727272727272727
      },
      {
       "move_pct": 1,
-      "rate": 0.24561403508771928
+      "rate": 0.2727272727272727
      },
      {
       "move_pct": 1.5,
-      "rate": 0.21052631578947367
+      "rate": 0.23636363636363636
      },
      {
       "move_pct": 2,
-      "rate": 0.15789473684210525
+      "rate": 0.2
      },
      {
       "move_pct": 2.5,
-      "rate": 0.08771929824561403
+      "rate": 0.14545454545454545
      },
      {
       "move_pct": 3,
-      "rate": 0.07017543859649122
+      "rate": 0.10909090909090909
      },
      {
       "move_pct": 4,
-      "rate": 0.017543859649122806
+      "rate": 0.05454545454545454
      },
      {
       "move_pct": 5,
-      "rate": 0.0
+      "rate": 0.03636363636363636
      },
      {
       "move_pct": 6,
-      "rate": 0.0
+      "rate": 0.01818181818181818
      }
     ]
    },
@@ -5356,8 +5356,8 @@
     "pairs_of": 231,
     "first": "2017-01-12",
     "last": "2026-12-03",
-    "mean_ret": 0.0004287604314412395,
-    "up_rate": 0.5516528925619835,
+    "mean_ret": 0.0004287596361020655,
+    "up_rate": 0.5495867768595041,
     "beyond_1_move": 0.15289256198347106
    },
    "tests": [
@@ -5366,11 +5366,11 @@
      "label": "Opening gap on the sell day",
      "target": "direction",
      "kind": "rank",
-     "r_train": 0.0203,
-     "p_train": 0.7096,
+     "r_train": 0.0202,
+     "p_train": 0.711,
      "n_train": 338,
-     "r_test": 0.0887,
-     "p_test": 0.2874,
+     "r_test": 0.0888,
+     "p_test": 0.2869,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -5380,11 +5380,11 @@
      "label": "Opening gap on the sell day",
      "target": "size",
      "kind": "rank",
-     "r_train": -0.1014,
-     "p_train": 0.0625,
+     "r_train": -0.1016,
+     "p_train": 0.0621,
      "n_train": 338,
-     "r_test": -0.092,
-     "p_test": 0.2696,
+     "r_test": -0.0918,
+     "p_test": 0.2711,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -5394,10 +5394,10 @@
      "label": "Opening gap on the sell day",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.003851057833607687,
+     "lo": 0.003851283175670963,
      "hi": null,
-     "r_train": -0.0103,
-     "p_train": 0.8951,
+     "r_train": -0.0105,
+     "p_train": 0.894,
      "n_train": 68,
      "r_test": 0.0208,
      "p_test": 0.8527,
@@ -5411,7 +5411,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.0041075484862111095,
+     "hi": -0.004107755193221928,
      "r_train": 0.0362,
      "p_train": 0.6448,
      "n_train": 68,
@@ -5429,8 +5429,8 @@
      "r_train": -0.0789,
      "p_train": 0.1476,
      "n_train": 338,
-     "r_test": -0.1027,
-     "p_test": 0.2176,
+     "r_test": -0.1032,
+     "p_test": 0.2155,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -5441,7 +5441,7 @@
      "target": "size",
      "kind": "rank",
      "r_train": -0.0878,
-     "p_train": 0.1071,
+     "p_train": 0.1072,
      "n_train": 338,
      "r_test": -0.2657,
      "p_test": 0.0011,
@@ -5454,7 +5454,7 @@
      "label": "Previous day's move",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.007555026961124424,
+     "lo": 0.0075551704566977585,
      "hi": null,
      "r_train": -0.1001,
      "p_train": 0.2019,
@@ -5471,7 +5471,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.0061274389469584845,
+     "hi": -0.006127463200138971,
      "r_train": 0.0338,
      "p_train": 0.6669,
      "n_train": 68,
@@ -5487,10 +5487,10 @@
      "target": "direction",
      "kind": "rank",
      "r_train": 0.0364,
-     "p_train": 0.5048,
+     "p_train": 0.5047,
      "n_train": 338,
-     "r_test": 0.0903,
-     "p_test": 0.2789,
+     "r_test": 0.0899,
+     "p_test": 0.2812,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -5510,8 +5510,8 @@
      "holds": true,
      "top_rate": 0.041237113402061855,
      "bottom_rate": 0.20618556701030927,
-     "top_mean": 0.001882123608841736,
-     "bottom_mean": -0.0005450498069563731,
+     "top_mean": 0.00188214556780009,
+     "bottom_mean": -0.0005450701044832683,
      "text": "When past week's move was low, SPY's moves to Friday ran bigger than usual, in both directions. It rose past one expected move 21% of the time in the bottom fifth of readings vs 4% in the top fifth."
     },
     {
@@ -5519,7 +5519,7 @@
      "label": "Past week's move",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.01828537726882643,
+     "lo": 0.018285051257207353,
      "hi": null,
      "r_train": -0.0519,
      "p_train": 0.5087,
@@ -5536,7 +5536,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.01034101611745888,
+     "hi": -0.010341132503657268,
      "r_train": -0.0615,
      "p_train": 0.4327,
      "n_train": 68,
@@ -5552,10 +5552,10 @@
      "target": "direction",
      "kind": "rank",
      "r_train": 0.0418,
-     "p_train": 0.444,
+     "p_train": 0.4435,
      "n_train": 338,
-     "r_test": 0.03,
-     "p_test": 0.7198,
+     "r_test": 0.0298,
+     "p_test": 0.7212,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -5566,7 +5566,7 @@
      "target": "size",
      "kind": "rank",
      "r_train": -0.0867,
-     "p_train": 0.1114,
+     "p_train": 0.1117,
      "n_train": 338,
      "r_test": -0.2292,
      "p_test": 0.0053,
@@ -5579,7 +5579,7 @@
      "label": "Past month's move",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.03870947788103499,
+     "lo": 0.03870897449184416,
      "hi": null,
      "r_train": 0.0146,
      "p_train": 0.8524,
@@ -5596,9 +5596,9 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.023129297806072906,
-     "r_train": -0.0931,
-     "p_train": 0.2352,
+     "hi": -0.023129793755907953,
+     "r_train": -0.0932,
+     "p_train": 0.2346,
      "n_train": 68,
      "r_test": 0.0288,
      "p_test": 0.8509,
@@ -5612,10 +5612,10 @@
      "target": "direction",
      "kind": "rank",
      "r_train": -0.0395,
-     "p_train": 0.4695,
+     "p_train": 0.4697,
      "n_train": 338,
-     "r_test": -0.0116,
-     "p_test": 0.8895,
+     "r_test": -0.0119,
+     "p_test": 0.8872,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -5626,7 +5626,7 @@
      "target": "size",
      "kind": "rank",
      "r_train": -0.1273,
-     "p_train": 0.0191,
+     "p_train": 0.0192,
      "n_train": 338,
      "r_test": -0.2093,
      "p_test": 0.0111,
@@ -5639,10 +5639,10 @@
      "label": "RSI (14-day)",
      "target": "high_end",
      "kind": "tail",
-     "lo": 66.25949972314848,
+     "lo": 66.25948266597476,
      "hi": null,
-     "r_train": 0.0253,
-     "p_train": 0.7473,
+     "r_train": 0.0254,
+     "p_train": 0.7463,
      "n_train": 68,
      "r_test": -0.0168,
      "p_test": 0.8822,
@@ -5656,7 +5656,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 46.30539303914137,
+     "hi": 46.30534311705267,
      "r_train": 0.0864,
      "p_train": 0.2709,
      "n_train": 68,
@@ -5671,11 +5671,11 @@
      "label": "Distance above 20-day average",
      "target": "direction",
      "kind": "rank",
-     "r_train": 0.0191,
-     "p_train": 0.7262,
+     "r_train": 0.0192,
+     "p_train": 0.7258,
      "n_train": 338,
-     "r_test": 0.0537,
-     "p_test": 0.5206,
+     "r_test": 0.0533,
+     "p_test": 0.5236,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -5685,7 +5685,7 @@
      "label": "Distance above 20-day average",
      "target": "size",
      "kind": "rank",
-     "r_train": -0.1981,
+     "r_train": -0.198,
      "p_train": 0.0002,
      "n_train": 338,
      "r_test": -0.3171,
@@ -5695,8 +5695,8 @@
      "holds": true,
      "top_rate": 0.061855670103092786,
      "bottom_rate": 0.24742268041237114,
-     "top_mean": 0.002067635942935106,
-     "bottom_mean": 0.0012245466053518934,
+     "top_mean": 0.0020676632587423496,
+     "bottom_mean": 0.0012245283228637834,
      "text": "When distance above 20-day average was low, SPY's moves to Friday ran bigger than usual, in both directions. It rose past one expected move 25% of the time in the bottom fifth of readings vs 6% in the top fifth."
     },
     {
@@ -5704,7 +5704,7 @@
      "label": "Distance above 20-day average",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.020615077599033783,
+     "lo": 0.020615095711943355,
      "hi": null,
      "r_train": 0.0111,
      "p_train": 0.8874,
@@ -5721,9 +5721,9 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.011033418118824833,
-     "r_train": 0.0109,
-     "p_train": 0.8896,
+     "hi": -0.011033671028506874,
+     "r_train": 0.0108,
+     "p_train": 0.8907,
      "n_train": 68,
      "r_test": 0.0526,
      "p_test": 0.7119,
@@ -5737,10 +5737,10 @@
      "target": "direction",
      "kind": "rank",
      "r_train": -0.065,
-     "p_train": 0.2382,
+     "p_train": 0.2387,
      "n_train": 331,
-     "r_test": 0.008,
-     "p_test": 0.9236,
+     "r_test": 0.0081,
+     "p_test": 0.9228,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -5750,8 +5750,8 @@
      "label": "Distance above 50-day average",
      "target": "size",
      "kind": "rank",
-     "r_train": -0.087,
-     "p_train": 0.1142,
+     "r_train": -0.0869,
+     "p_train": 0.1145,
      "n_train": 331,
      "r_test": -0.1581,
      "p_test": 0.0566,
@@ -5764,10 +5764,10 @@
      "label": "Distance above 50-day average",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.03907515814431073,
+     "lo": 0.0390748944158843,
      "hi": null,
-     "r_train": -0.0196,
-     "p_train": 0.8047,
+     "r_train": -0.0194,
+     "p_train": 0.8058,
      "n_train": 67,
      "r_test": 0.0449,
      "p_test": 0.6693,
@@ -5781,7 +5781,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.014628212887579428,
+     "hi": -0.014628230359498118,
      "r_train": -0.0652,
      "p_train": 0.4095,
      "n_train": 67,
@@ -5799,8 +5799,8 @@
      "r_train": 0.0537,
      "p_train": 0.3253,
      "n_train": 338,
-     "r_test": 0.0988,
-     "p_test": 0.2357,
+     "r_test": 0.0987,
+     "p_test": 0.2363,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -5810,8 +5810,8 @@
      "label": "Recent volatility (20-day)",
      "target": "size",
      "kind": "rank",
-     "r_train": -0.0738,
-     "p_train": 0.176,
+     "r_train": -0.0739,
+     "p_train": 0.1755,
      "n_train": 338,
      "r_test": -0.1521,
      "p_test": 0.0668,
@@ -5824,10 +5824,10 @@
      "label": "Recent volatility (20-day)",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.21525020011732132,
+     "lo": 0.2152495873632311,
      "hi": null,
-     "r_train": -0.0808,
-     "p_train": 0.3029,
+     "r_train": -0.0809,
+     "p_train": 0.3022,
      "n_train": 68,
      "r_test": null,
      "p_test": null,
@@ -5841,9 +5841,9 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 0.07913241435184483,
-     "r_train": 0.0688,
-     "p_train": 0.3802,
+     "hi": 0.07913216648105624,
+     "r_train": 0.069,
+     "p_train": 0.3794,
      "n_train": 68,
      "r_test": null,
      "p_test": null,
@@ -5856,11 +5856,11 @@
      "label": "Volatility picking up (5-day vs 20-day)",
      "target": "direction",
      "kind": "rank",
-     "r_train": -0.0463,
-     "p_train": 0.3969,
+     "r_train": -0.0462,
+     "p_train": 0.3971,
      "n_train": 338,
      "r_test": -0.0237,
-     "p_test": 0.7768,
+     "p_test": 0.777,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -5871,7 +5871,7 @@
      "target": "size",
      "kind": "rank",
      "r_train": 0.0768,
-     "p_train": 0.159,
+     "p_train": 0.1591,
      "n_train": 338,
      "r_test": 0.1221,
      "p_test": 0.1423,
@@ -5884,7 +5884,7 @@
      "label": "Volatility picking up (5-day vs 20-day)",
      "target": "high_end",
      "kind": "tail",
-     "lo": 1.2447845119436032,
+     "lo": 1.2447840669270147,
      "hi": null,
      "r_train": 0.0073,
      "p_train": 0.9259,
@@ -5901,7 +5901,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 0.595585328925233,
+     "hi": 0.5955689352545355,
      "r_train": 0.0136,
      "p_train": 0.8622,
      "n_train": 68,
@@ -5917,10 +5917,10 @@
      "target": "direction",
      "kind": "rank",
      "r_train": -0.0644,
-     "p_train": 0.2376,
+     "p_train": 0.2379,
      "n_train": 338,
-     "r_test": 0.0426,
-     "p_test": 0.6106,
+     "r_test": 0.0427,
+     "p_test": 0.6094,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -5977,10 +5977,10 @@
      "target": "direction",
      "kind": "rank",
      "r_train": -0.0329,
-     "p_train": 0.5464,
+     "p_train": 0.5467,
      "n_train": 338,
-     "r_test": 0.0258,
-     "p_test": 0.7581,
+     "r_test": 0.0257,
+     "p_test": 0.7589,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -6004,7 +6004,7 @@
      "label": "Previous day's trading range vs normal",
      "target": "high_end",
      "kind": "tail",
-     "lo": 1.42043552210767,
+     "lo": 1.4204355221076679,
      "hi": null,
      "r_train": -0.0728,
      "p_train": 0.3536,
@@ -6021,9 +6021,9 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 0.6275638898181244,
-     "r_train": -0.0099,
-     "p_train": 0.8995,
+     "hi": 0.6275638898181266,
+     "r_train": -0.0098,
+     "p_train": 0.9005,
      "n_train": 68,
      "r_test": 0.194,
      "p_test": 0.1337,
@@ -6037,10 +6037,10 @@
      "target": "direction",
      "kind": "rank",
      "r_train": -0.0022,
-     "p_train": 0.9682,
+     "p_train": 0.968,
      "n_train": 338,
-     "r_test": -0.027,
-     "p_test": 0.7464,
+     "r_test": -0.0267,
+     "p_test": 0.7491,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -6050,8 +6050,8 @@
      "label": "Past week vs Nasdaq-100",
      "target": "size",
      "kind": "rank",
-     "r_train": 0.1075,
-     "p_train": 0.0482,
+     "r_train": 0.1076,
+     "p_train": 0.048,
      "n_train": 338,
      "r_test": 0.1758,
      "p_test": 0.0337,
@@ -6064,7 +6064,7 @@
      "label": "Past week vs Nasdaq-100",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.007286766893975297,
+     "lo": 0.00728673663620927,
      "hi": null,
      "r_train": -0.048,
      "p_train": 0.5403,
@@ -6081,9 +6081,9 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.011458725075301877,
-     "r_train": 0.033,
-     "p_train": 0.674,
+     "hi": -0.011458429085249898,
+     "r_train": 0.0329,
+     "p_train": 0.675,
      "n_train": 68,
      "r_test": -0.0499,
      "p_test": 0.7149,
@@ -6097,10 +6097,10 @@
      "target": "direction",
      "kind": "rank",
      "r_train": 0.0275,
-     "p_train": 0.6152,
+     "p_train": 0.6149,
      "n_train": 338,
-     "r_test": 0.0739,
-     "p_test": 0.3759,
+     "r_test": 0.0735,
+     "p_test": 0.3786,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -6120,8 +6120,8 @@
      "holds": true,
      "top_rate": 0.030927835051546393,
      "bottom_rate": 0.2268041237113402,
-     "top_mean": 0.0007644222664494398,
-     "bottom_mean": -0.0010887708564697738,
+     "top_mean": 0.000764426800003143,
+     "bottom_mean": -0.0010887976239746999,
      "text": "When Nasdaq-100 (QQQ) past week was low, SPY's moves to Friday ran bigger than usual, in both directions. It rose past one expected move 23% of the time in the bottom fifth of readings vs 3% in the top fifth."
     },
     {
@@ -6129,10 +6129,10 @@
      "label": "Nasdaq-100 (QQQ) past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.025564904778087264,
+     "lo": 0.025564757207686698,
      "hi": null,
-     "r_train": -0.1123,
-     "p_train": 0.1523,
+     "r_train": -0.1124,
+     "p_train": 0.1519,
      "n_train": 68,
      "r_test": 0.1211,
      "p_test": 0.3269,
@@ -6146,7 +6146,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.012124562908144183,
+     "hi": -0.012124481292619334,
      "r_train": -0.0597,
      "p_train": 0.4467,
      "n_train": 68,
@@ -6162,10 +6162,10 @@
      "target": "direction",
      "kind": "rank",
      "r_train": 0.0442,
-     "p_train": 0.4185,
+     "p_train": 0.4181,
      "n_train": 338,
-     "r_test": 0.0943,
-     "p_test": 0.2579,
+     "r_test": 0.0939,
+     "p_test": 0.2599,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -6185,8 +6185,8 @@
      "holds": true,
      "top_rate": 0.07216494845360824,
      "bottom_rate": 0.1958762886597938,
-     "top_mean": 0.0016390141659762406,
-     "bottom_mean": -0.0009790953331341556,
+     "top_mean": 0.0016390088126998468,
+     "bottom_mean": -0.000979108140905795,
      "text": "When chip stocks (SMH) past week was low, SPY's moves to Friday ran bigger than usual, in both directions. It rose past one expected move 20% of the time in the bottom fifth of readings vs 7% in the top fifth."
     },
     {
@@ -6194,10 +6194,10 @@
      "label": "Chip stocks (SMH) past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.03724126681442144,
+     "lo": 0.037241305595638215,
      "hi": null,
-     "r_train": 0.0191,
-     "p_train": 0.808,
+     "r_train": 0.019,
+     "p_train": 0.8091,
      "n_train": 68,
      "r_test": 0.2417,
      "p_test": 0.0192,
@@ -6229,8 +6229,8 @@
      "r_train": -0.052,
      "p_train": 0.3412,
      "n_train": 338,
-     "r_test": -0.1478,
-     "p_test": 0.075,
+     "r_test": -0.1483,
+     "p_test": 0.0741,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -6241,7 +6241,7 @@
      "target": "size",
      "kind": "rank",
      "r_train": -0.0918,
-     "p_train": 0.092,
+     "p_train": 0.0921,
      "n_train": 338,
      "r_test": -0.2695,
      "p_test": 0.001,
@@ -6254,7 +6254,7 @@
      "label": "Peer stocks' previous day",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.008611140522187801,
+     "lo": 0.008611165222226555,
      "hi": null,
      "r_train": -0.0777,
      "p_train": 0.3222,
@@ -6271,7 +6271,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.006257767796232246,
+     "hi": -0.006257498284420238,
      "r_train": 0.0094,
      "p_train": 0.9049,
      "n_train": 68,
@@ -6287,10 +6287,10 @@
      "target": "direction",
      "kind": "rank",
      "r_train": 0.038,
-     "p_train": 0.4869,
+     "p_train": 0.4868,
      "n_train": 338,
-     "r_test": 0.077,
-     "p_test": 0.356,
+     "r_test": 0.0766,
+     "p_test": 0.3587,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -6310,8 +6310,8 @@
      "holds": true,
      "top_rate": 0.020618556701030927,
      "bottom_rate": 0.20618556701030927,
-     "top_mean": 0.00031008712565710626,
-     "bottom_mean": 0.00022289707333435086,
+     "top_mean": 0.0003101032234946274,
+     "bottom_mean": 0.00022288114693515485,
      "text": "When peer stocks' past week was low, SPY's moves to Friday ran bigger than usual, in both directions. It rose past one expected move 21% of the time in the bottom fifth of readings vs 2% in the top fifth."
     },
     {
@@ -6319,10 +6319,10 @@
      "label": "Peer stocks' past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.02007456565847779,
+     "lo": 0.020074783770989015,
      "hi": null,
-     "r_train": -0.0779,
-     "p_train": 0.3208,
+     "r_train": -0.078,
+     "p_train": 0.3201,
      "n_train": 68,
      "r_test": 0.1088,
      "p_test": 0.3928,
@@ -6336,7 +6336,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.01316704131475548,
+     "hi": -0.013167022533471507,
      "r_train": -0.07,
      "p_train": 0.372,
      "n_train": 68,
@@ -6354,8 +6354,8 @@
      "r_train": 0.0837,
      "p_train": 0.1247,
      "n_train": 338,
-     "r_test": 0.0008,
-     "p_test": 0.9921,
+     "r_test": 0.0009,
+     "p_test": 0.9914,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -6365,8 +6365,8 @@
      "label": "VIX level",
      "target": "size",
      "kind": "rank",
-     "r_train": 0.0759,
-     "p_train": 0.164,
+     "r_train": 0.0758,
+     "p_train": 0.1643,
      "n_train": 338,
      "r_test": 0.1385,
      "p_test": 0.0956,
@@ -6397,8 +6397,8 @@
      "kind": "tail",
      "lo": null,
      "hi": 12.898000144958496,
-     "r_train": 0.0358,
-     "p_train": 0.6478,
+     "r_train": 0.0359,
+     "p_train": 0.6468,
      "n_train": 68,
      "r_test": null,
      "p_test": null,
@@ -6412,10 +6412,10 @@
      "target": "direction",
      "kind": "rank",
      "r_train": -0.0578,
-     "p_train": 0.2896,
+     "p_train": 0.2897,
      "n_train": 338,
-     "r_test": -0.1169,
-     "p_test": 0.1604,
+     "r_test": -0.1167,
+     "p_test": 0.161,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -6435,8 +6435,8 @@
      "holds": true,
      "top_rate": 0.2268041237113402,
      "bottom_rate": 0.12371134020618557,
-     "top_mean": -0.0011044271420792573,
-     "bottom_mean": 0.002943672388557974,
+     "top_mean": -0.0011044698307113403,
+     "bottom_mean": 0.002943680975380145,
      "text": "When VIX change over the past week was high, SPY's moves to Friday ran bigger than usual, in both directions. It rose past one expected move 23% of the time in the top fifth of readings vs 12% in the bottom fifth."
     },
     {
@@ -6462,8 +6462,8 @@
      "kind": "tail",
      "lo": null,
      "hi": -2.177999877929687,
-     "r_train": -0.0382,
-     "p_train": 0.626,
+     "r_train": -0.0383,
+     "p_train": 0.625,
      "n_train": 68,
      "r_test": 0.3563,
      "p_test": 0.0106,
@@ -6477,10 +6477,10 @@
      "target": "direction",
      "kind": "rank",
      "r_train": -0.0185,
-     "p_train": 0.7348,
+     "p_train": 0.7353,
      "n_train": 338,
-     "r_test": 0.0759,
-     "p_test": 0.3629,
+     "r_test": 0.076,
+     "p_test": 0.3624,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -6490,7 +6490,7 @@
      "label": "Short-term fear vs 30-day (VIX9D \u00f7 VIX)",
      "target": "size",
      "kind": "rank",
-     "r_train": 0.1468,
+     "r_train": 0.1467,
      "p_train": 0.0068,
      "n_train": 338,
      "r_test": 0.132,
@@ -6522,8 +6522,8 @@
      "kind": "tail",
      "lo": null,
      "hi": 0.8495439580353249,
-     "r_train": 0.0938,
-     "p_train": 0.2319,
+     "r_train": 0.0939,
+     "p_train": 0.2313,
      "n_train": 68,
      "r_test": 0.0141,
      "p_test": 0.9178,
@@ -6536,11 +6536,11 @@
      "label": "10-year Treasury yield change, past week",
      "target": "direction",
      "kind": "rank",
-     "r_train": -0.1494,
-     "p_train": 0.0059,
+     "r_train": -0.1495,
+     "p_train": 0.0058,
      "n_train": 338,
-     "r_test": 0.0048,
-     "p_test": 0.954,
+     "r_test": 0.005,
+     "p_test": 0.9519,
      "n_test": 146,
      "found": true,
      "holds": false
@@ -6551,7 +6551,7 @@
      "target": "size",
      "kind": "rank",
      "r_train": -0.0203,
-     "p_train": 0.7101,
+     "p_train": 0.7098,
      "n_train": 338,
      "r_test": -0.0789,
      "p_test": 0.3447,
@@ -6566,8 +6566,8 @@
      "kind": "tail",
      "lo": 0.09460000991821291,
      "hi": null,
-     "r_train": -0.1552,
-     "p_train": 0.0479,
+     "r_train": -0.1553,
+     "p_train": 0.0477,
      "n_train": 68,
      "r_test": 0.0839,
      "p_test": 0.464,
@@ -6597,10 +6597,10 @@
      "target": "direction",
      "kind": "rank",
      "r_train": -0.0347,
-     "p_train": 0.5252,
+     "p_train": 0.5246,
      "n_train": 338,
-     "r_test": -0.0503,
-     "p_test": 0.5472,
+     "r_test": -0.0498,
+     "p_test": 0.5508,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -6657,10 +6657,10 @@
      "target": "direction",
      "kind": "rank",
      "r_train": -0.0896,
-     "p_train": 0.1,
+     "p_train": 0.1002,
      "n_train": 338,
-     "r_test": -0.1119,
-     "p_test": 0.1789,
+     "r_test": -0.1121,
+     "p_test": 0.1783,
      "n_test": 146,
      "found": false,
      "holds": false
@@ -6671,7 +6671,7 @@
      "target": "size",
      "kind": "rank",
      "r_train": -0.0758,
-     "p_train": 0.1645,
+     "p_train": 0.1643,
      "n_train": 338,
      "r_test": 0.0156,
      "p_test": 0.8521,
@@ -6974,8 +6974,8 @@
     "vix_chg_5d:size"
    ],
    "suggestion": {
-    "sigma_pct": 2.351,
-    "move_pct": 3.483,
+    "sigma_pct": 2.455,
+    "move_pct": 3.543,
     "target_rate": 0.1095,
     "base_target_rate": 0.15,
     "lookalike": {
@@ -6983,9 +6983,9 @@
       "beats_chance": true,
       "p": 0.005,
       "base_rate": 16.9,
-      "rate_now": 26.0,
-      "lookalikes_assigned": 3,
-      "as_of": "2026-12-09",
+      "rate_now": 28.0,
+      "lookalikes_assigned": 4,
+      "as_of": "2026-12-10",
       "ratio": 1.37,
       "applied": true,
       "group": "Lookalikes most often assigned",
@@ -6996,9 +6996,9 @@
       "beats_chance": true,
       "p": 0.005,
       "base_rate": 19.2,
-      "rate_now": 32.0,
-      "lookalikes_assigned": 3,
-      "as_of": "2026-12-09",
+      "rate_now": 26.0,
+      "lookalikes_assigned": 4,
+      "as_of": "2026-12-10",
       "ratio": 1.31,
       "applied": true,
       "group": "Lookalikes most often assigned",
@@ -7009,61 +7009,20 @@
     "n_sample": 54,
     "conditioned_on": [
      "Distance above 20-day average is low now",
-     "Peer stocks' past week is in the middle now"
+     "Peer stocks' past week is low now"
     ],
     "exceed_table": [
      {
       "move_pct": 0.5,
-      "rate": 0.4444444444444444
+      "rate": 0.48148148148148145
      },
      {
       "move_pct": 1,
-      "rate": 0.37037037037037035
+      "rate": 0.46296296296296297
      },
      {
       "move_pct": 1.5,
-      "rate": 0.35185185185185186
-     },
-     {
-      "move_pct": 2,
-      "rate": 0.25925925925925924
-     },
-     {
-      "move_pct": 2.5,
-      "rate": 0.2222222222222222
-     },
-     {
-      "move_pct": 3,
-      "rate": 0.14814814814814814
-     },
-     {
-      "move_pct": 4,
-      "rate": 0.07407407407407407
-     },
-     {
-      "move_pct": 5,
-      "rate": 0.037037037037037035
-     },
-     {
-      "move_pct": 6,
-      "rate": 0.0
-     }
-    ],
-    "put_move_pct": 2.795,
-    "put_target_rate": 0.1908,
-    "put_base_target_rate": 0.25,
-    "put_exceed_table": [
-     {
-      "move_pct": 0.5,
-      "rate": 0.4074074074074074
-     },
-     {
-      "move_pct": 1,
-      "rate": 0.35185185185185186
-     },
-     {
-      "move_pct": 1.5,
-      "rate": 0.3148148148148148
+      "rate": 0.3333333333333333
      },
      {
       "move_pct": 2,
@@ -7071,7 +7030,7 @@
      },
      {
       "move_pct": 2.5,
-      "rate": 0.25925925925925924
+      "rate": 0.2037037037037037
      },
      {
       "move_pct": 3,
@@ -7084,6 +7043,47 @@
      {
       "move_pct": 5,
       "rate": 0.05555555555555555
+     },
+     {
+      "move_pct": 6,
+      "rate": 0.018518518518518517
+     }
+    ],
+    "put_move_pct": 2.841,
+    "put_target_rate": 0.1908,
+    "put_base_target_rate": 0.25,
+    "put_exceed_table": [
+     {
+      "move_pct": 0.5,
+      "rate": 0.4074074074074074
+     },
+     {
+      "move_pct": 1,
+      "rate": 0.3333333333333333
+     },
+     {
+      "move_pct": 1.5,
+      "rate": 0.2777777777777778
+     },
+     {
+      "move_pct": 2,
+      "rate": 0.2777777777777778
+     },
+     {
+      "move_pct": 2.5,
+      "rate": 0.24074074074074073
+     },
+     {
+      "move_pct": 3,
+      "rate": 0.18518518518518517
+     },
+     {
+      "move_pct": 4,
+      "rate": 0.07407407407407407
+     },
+     {
+      "move_pct": 5,
+      "rate": 0.037037037037037035
      },
      {
       "move_pct": 6,
@@ -7106,7 +7106,7 @@
     "pairs_of": 231,
     "first": "2017-01-19",
     "last": "2026-12-03",
-    "mean_ret": 0.0014320690954696385,
+    "mean_ret": 0.001432060154143437,
     "up_rate": 0.5942350332594235,
     "beyond_1_move": 0.16851441241685144
    },
@@ -7116,11 +7116,11 @@
      "label": "Opening gap on the sell day",
      "target": "direction",
      "kind": "rank",
-     "r_train": -0.0037,
-     "p_train": 0.9478,
+     "r_train": -0.0038,
+     "p_train": 0.9465,
      "n_train": 315,
-     "r_test": 0.162,
-     "p_test": 0.0595,
+     "r_test": 0.1622,
+     "p_test": 0.0591,
      "n_test": 136,
      "found": false,
      "holds": false
@@ -7130,11 +7130,11 @@
      "label": "Opening gap on the sell day",
      "target": "size",
      "kind": "rank",
-     "r_train": -0.1495,
-     "p_train": 0.0078,
+     "r_train": -0.1497,
+     "p_train": 0.0077,
      "n_train": 315,
-     "r_test": -0.0193,
-     "p_test": 0.8239,
+     "r_test": -0.0192,
+     "p_test": 0.8245,
      "n_test": 136,
      "found": true,
      "holds": false
@@ -7144,7 +7144,7 @@
      "label": "Opening gap on the sell day",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.004105843750402373,
+     "lo": 0.004105801628636031,
      "hi": null,
      "r_train": -0.0743,
      "p_train": 0.3615,
@@ -7161,7 +7161,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.003771587150981181,
+     "hi": -0.0037720502542165184,
      "r_train": 0.0649,
      "p_train": 0.4257,
      "n_train": 63,
@@ -7204,7 +7204,7 @@
      "label": "Previous day's move",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.007595352132802048,
+     "lo": 0.0075951860995234115,
      "hi": null,
      "r_train": -0.0648,
      "p_train": 0.4266,
@@ -7221,7 +7221,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.0062602831634064994,
+     "hi": -0.006260050274067841,
      "r_train": -0.0016,
      "p_train": 0.984,
      "n_train": 63,
@@ -7260,8 +7260,8 @@
      "holds": true,
      "top_rate": 0.07692307692307693,
      "bottom_rate": 0.2087912087912088,
-     "top_mean": 0.003312140259777465,
-     "bottom_mean": 0.0011170487076961454,
+     "top_mean": 0.0033121076301771087,
+     "bottom_mean": 0.001117054967554656,
      "text": "When past week's move was low, SPY's moves to Monday ran bigger than usual, in both directions. It rose past one expected move 21% of the time in the bottom fifth of readings vs 8% in the top fifth."
     },
     {
@@ -7269,7 +7269,7 @@
      "label": "Past week's move",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.018594862701541637,
+     "lo": 0.018594400147081126,
      "hi": null,
      "r_train": -0.0294,
      "p_train": 0.7186,
@@ -7286,7 +7286,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.010510737200324223,
+     "hi": -0.010510544829190846,
      "r_train": -0.0912,
      "p_train": 0.2628,
      "n_train": 63,
@@ -7325,8 +7325,8 @@
      "holds": true,
      "top_rate": 0.10989010989010989,
      "bottom_rate": 0.1978021978021978,
-     "top_mean": 0.002626936598258303,
-     "bottom_mean": 0.000527355575201576,
+     "top_mean": 0.0026269155469942815,
+     "bottom_mean": 0.0005273410258015799,
      "text": "When past month's move was low, SPY's moves to Monday ran bigger than usual, in both directions. It rose past one expected move 20% of the time in the bottom fifth of readings vs 11% in the top fifth."
     },
     {
@@ -7334,7 +7334,7 @@
      "label": "Past month's move",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.03885855983432106,
+     "lo": 0.03885822871274934,
      "hi": null,
      "r_train": -0.0282,
      "p_train": 0.729,
@@ -7351,7 +7351,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.0193869775219228,
+     "hi": -0.01938699114388438,
      "r_train": -0.102,
      "p_train": 0.2103,
      "n_train": 63,
@@ -7390,8 +7390,8 @@
      "holds": true,
      "top_rate": 0.14285714285714285,
      "bottom_rate": 0.27472527472527475,
-     "top_mean": 0.0007145799830188833,
-     "bottom_mean": 0.0019596792012468982,
+     "top_mean": 0.0007145752324240012,
+     "bottom_mean": 0.001959655368353619,
      "text": "When RSI (14-day) was low, SPY's moves to Monday ran bigger than usual, in both directions. It rose past one expected move 27% of the time in the bottom fifth of readings vs 14% in the top fifth."
     },
     {
@@ -7399,7 +7399,7 @@
      "label": "RSI (14-day)",
      "target": "high_end",
      "kind": "tail",
-     "lo": 66.05347159542214,
+     "lo": 66.05346680838528,
      "hi": null,
      "r_train": -0.0297,
      "p_train": 0.7151,
@@ -7416,7 +7416,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 46.00807568538566,
+     "hi": 46.00810514080769,
      "r_train": 0.0053,
      "p_train": 0.9482,
      "n_train": 63,
@@ -7455,8 +7455,8 @@
      "holds": true,
      "top_rate": 0.07692307692307693,
      "bottom_rate": 0.26373626373626374,
-     "top_mean": 0.0022811287415508774,
-     "bottom_mean": 0.0031648103699411373,
+     "top_mean": 0.002281116231869629,
+     "bottom_mean": 0.003164792786921411,
      "text": "When distance above 20-day average was low, SPY's moves to Monday ran bigger than usual, in both directions. It rose past one expected move 26% of the time in the bottom fifth of readings vs 8% in the top fifth."
     },
     {
@@ -7464,7 +7464,7 @@
      "label": "Distance above 20-day average",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.020429846819533064,
+     "lo": 0.02043010128691512,
      "hi": null,
      "r_train": -0.0777,
      "p_train": 0.34,
@@ -7481,7 +7481,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.0109823605617267,
+     "hi": -0.010982560883888581,
      "r_train": -0.0154,
      "p_train": 0.8503,
      "n_train": 63,
@@ -7497,7 +7497,7 @@
      "target": "direction",
      "kind": "rank",
      "r_train": -0.0457,
-     "p_train": 0.4231,
+     "p_train": 0.4232,
      "n_train": 310,
      "r_test": -0.0089,
      "p_test": 0.9181,
@@ -7524,7 +7524,7 @@
      "label": "Distance above 50-day average",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.03848531536798943,
+     "lo": 0.03848518772344014,
      "hi": null,
      "r_train": -0.1216,
      "p_train": 0.1386,
@@ -7541,7 +7541,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.014637805433909667,
+     "hi": -0.014637854819792273,
      "r_train": -0.1456,
      "p_train": 0.0763,
      "n_train": 62,
@@ -7584,7 +7584,7 @@
      "label": "Recent volatility (20-day)",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.21389013640662854,
+     "lo": 0.21389037908548078,
      "hi": null,
      "r_train": -0.1114,
      "p_train": 0.1716,
@@ -7601,7 +7601,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 0.07966038961910808,
+     "hi": 0.07966025383869066,
      "r_train": 0.0965,
      "p_train": 0.2361,
      "n_train": 63,
@@ -7616,8 +7616,8 @@
      "label": "Volatility picking up (5-day vs 20-day)",
      "target": "direction",
      "kind": "rank",
-     "r_train": -0.009,
-     "p_train": 0.8732,
+     "r_train": -0.0091,
+     "p_train": 0.8728,
      "n_train": 315,
      "r_test": 0.0333,
      "p_test": 0.7009,
@@ -7640,8 +7640,8 @@
      "holds": true,
      "top_rate": 0.21978021978021978,
      "bottom_rate": 0.06593406593406594,
-     "top_mean": -0.0014391216321852783,
-     "bottom_mean": 0.00029220967694179985,
+     "top_mean": -0.001439137117143339,
+     "bottom_mean": 0.0002922105320951509,
      "text": "When volatility picking up (5-day vs 20-day) was high, SPY's moves to Monday ran bigger than usual, in both directions. It rose past one expected move 22% of the time in the top fifth of readings vs 7% in the bottom fifth."
     },
     {
@@ -7649,7 +7649,7 @@
      "label": "Volatility picking up (5-day vs 20-day)",
      "target": "high_end",
      "kind": "tail",
-     "lo": 1.2508237575219736,
+     "lo": 1.2508261927036812,
      "hi": null,
      "r_train": -0.0053,
      "p_train": 0.9482,
@@ -7666,7 +7666,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 0.6060709006350136,
+     "hi": 0.6060684665534788,
      "r_train": -0.0753,
      "p_train": 0.355,
      "n_train": 63,
@@ -7705,8 +7705,8 @@
      "holds": true,
      "top_rate": 0.25274725274725274,
      "bottom_rate": 0.10989010989010989,
-     "top_mean": -0.0013100114467984327,
-     "bottom_mean": 0.003613830560054624,
+     "top_mean": -0.0013100297868361812,
+     "bottom_mean": 0.0036137948767796225,
      "text": "When previous day's volume vs normal was high, SPY's moves to Monday ran bigger than usual, in both directions. It rose past one expected move 25% of the time in the top fifth of readings vs 11% in the bottom fifth."
     },
     {
@@ -7770,8 +7770,8 @@
      "holds": true,
      "top_rate": 0.24175824175824176,
      "bottom_rate": 0.10989010989010989,
-     "top_mean": 0.00044360051486086157,
-     "bottom_mean": 0.0028634950363005587,
+     "top_mean": 0.00044357376173709886,
+     "bottom_mean": 0.00286349071444801,
      "text": "When previous day's trading range vs normal was high, SPY's moves to Monday ran bigger than usual, in both directions. It rose past one expected move 24% of the time in the top fifth of readings vs 11% in the bottom fifth."
     },
     {
@@ -7779,7 +7779,7 @@
      "label": "Previous day's trading range vs normal",
      "target": "high_end",
      "kind": "tail",
-     "lo": 1.4480610565302465,
+     "lo": 1.4480610565302434,
      "hi": null,
      "r_train": -0.0412,
      "p_train": 0.613,
@@ -7796,7 +7796,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": 0.631309229586349,
+     "hi": 0.6313092295863479,
      "r_train": -0.0083,
      "p_train": 0.9187,
      "n_train": 63,
@@ -7811,8 +7811,8 @@
      "label": "Past week vs Nasdaq-100",
      "target": "direction",
      "kind": "rank",
-     "r_train": -0.0384,
-     "p_train": 0.4971,
+     "r_train": -0.0385,
+     "p_train": 0.4966,
      "n_train": 315,
      "r_test": 0.0052,
      "p_test": 0.952,
@@ -7826,7 +7826,7 @@
      "target": "size",
      "kind": "rank",
      "r_train": 0.0929,
-     "p_train": 0.0999,
+     "p_train": 0.0997,
      "n_train": 315,
      "r_test": 0.1649,
      "p_test": 0.055,
@@ -7839,7 +7839,7 @@
      "label": "Past week vs Nasdaq-100",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.0075841704015846565,
+     "lo": 0.007584097995361017,
      "hi": null,
      "r_train": -0.1143,
      "p_train": 0.1607,
@@ -7856,7 +7856,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.011286796363886164,
+     "hi": -0.011287395575658676,
      "r_train": -0.0432,
      "p_train": 0.5958,
      "n_train": 63,
@@ -7895,8 +7895,8 @@
      "holds": true,
      "top_rate": 0.04395604395604396,
      "bottom_rate": 0.21978021978021978,
-     "top_mean": 0.0017559668301930043,
-     "bottom_mean": -0.0002989783101249347,
+     "top_mean": 0.0017559427571256624,
+     "bottom_mean": -0.0002989689596263151,
      "text": "When Nasdaq-100 (QQQ) past week was low, SPY's moves to Monday ran bigger than usual, in both directions. It rose past one expected move 22% of the time in the bottom fifth of readings vs 4% in the top fifth."
     },
     {
@@ -7904,7 +7904,7 @@
      "label": "Nasdaq-100 (QQQ) past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.0254920033496493,
+     "lo": 0.02549181249285604,
      "hi": null,
      "r_train": -0.1047,
      "p_train": 0.1987,
@@ -7921,7 +7921,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.012443190302394911,
+     "hi": -0.012443086366424081,
      "r_train": -0.1197,
      "p_train": 0.1418,
      "n_train": 63,
@@ -7964,7 +7964,7 @@
      "label": "Chip stocks (SMH) past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.03649516045755307,
+     "lo": 0.03649505474434759,
      "hi": null,
      "r_train": 0.0685,
      "p_train": 0.4002,
@@ -8024,7 +8024,7 @@
      "label": "Peer stocks' previous day",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.00873137635139975,
+     "lo": 0.008731390831204972,
      "hi": null,
      "r_train": -0.0021,
      "p_train": 0.979,
@@ -8041,7 +8041,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.006512931512481905,
+     "hi": -0.006512888605592462,
      "r_train": 0.004,
      "p_train": 0.9605,
      "n_train": 63,
@@ -8080,8 +8080,8 @@
      "holds": true,
      "top_rate": 0.08791208791208792,
      "bottom_rate": 0.21978021978021978,
-     "top_mean": 0.0032377561470982065,
-     "bottom_mean": 0.0015283541561376074,
+     "top_mean": 0.0032377355475940446,
+     "bottom_mean": 0.0015283492314130673,
      "text": "When peer stocks' past week was low, SPY's moves to Monday ran bigger than usual, in both directions. It rose past one expected move 22% of the time in the bottom fifth of readings vs 9% in the top fifth."
     },
     {
@@ -8089,7 +8089,7 @@
      "label": "Peer stocks' past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.020770325379927543,
+     "lo": 0.020770288195889455,
      "hi": null,
      "r_train": 0.0281,
      "p_train": 0.7302,
@@ -8106,7 +8106,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.013137052572806632,
+     "hi": -0.013137150013202717,
      "r_train": -0.0714,
      "p_train": 0.3805,
      "n_train": 63,
@@ -8742,93 +8742,93 @@
     "peers_5d:size"
    ],
    "suggestion": {
-    "sigma_pct": 2.879,
-    "move_pct": 3.197,
+    "sigma_pct": 3.007,
+    "move_pct": 4.62,
     "target_rate": 0.15,
     "base_target_rate": 0.15,
     "lookalike": null,
-    "n_sample": 51,
+    "n_sample": 49,
     "conditioned_on": [
      "Distance above 20-day average is low now",
-     "Previous day's volume vs normal is low now"
+     "Previous day's volume vs normal is in the middle now"
     ],
     "exceed_table": [
      {
       "move_pct": 0.5,
-      "rate": 0.47058823529411764
+      "rate": 0.46938775510204084
      },
      {
       "move_pct": 1,
-      "rate": 0.39215686274509803
+      "rate": 0.4489795918367347
      },
      {
       "move_pct": 1.5,
-      "rate": 0.35294117647058826
+      "rate": 0.40816326530612246
      },
      {
       "move_pct": 2,
-      "rate": 0.3137254901960784
+      "rate": 0.3469387755102041
      },
      {
       "move_pct": 2.5,
-      "rate": 0.27450980392156865
+      "rate": 0.2857142857142857
      },
      {
       "move_pct": 3,
-      "rate": 0.17647058823529413
+      "rate": 0.2653061224489796
      },
      {
       "move_pct": 4,
-      "rate": 0.09803921568627451
+      "rate": 0.20408163265306123
      },
      {
       "move_pct": 5,
-      "rate": 0.0784313725490196
+      "rate": 0.10204081632653061
      },
      {
       "move_pct": 6,
-      "rate": 0.0196078431372549
+      "rate": 0.04081632653061224
      }
     ],
-    "put_move_pct": 1.506,
+    "put_move_pct": 1.52,
     "put_target_rate": 0.25,
     "put_base_target_rate": 0.25,
     "put_exceed_table": [
      {
       "move_pct": 0.5,
-      "rate": 0.37254901960784315
+      "rate": 0.40816326530612246
      },
      {
       "move_pct": 1,
-      "rate": 0.35294117647058826
+      "rate": 0.3673469387755102
      },
      {
       "move_pct": 1.5,
-      "rate": 0.2549019607843137
+      "rate": 0.2653061224489796
      },
      {
       "move_pct": 2,
-      "rate": 0.19607843137254902
+      "rate": 0.20408163265306123
      },
      {
       "move_pct": 2.5,
-      "rate": 0.1568627450980392
+      "rate": 0.12244897959183673
      },
      {
       "move_pct": 3,
-      "rate": 0.1568627450980392
+      "rate": 0.12244897959183673
      },
      {
       "move_pct": 4,
-      "rate": 0.13725490196078433
+      "rate": 0.08163265306122448
      },
      {
       "move_pct": 5,
-      "rate": 0.11764705882352941
+      "rate": 0.08163265306122448
      },
      {
       "move_pct": 6,
-      "rate": 0.058823529411764705
+      "rate": 0.04081632653061224
      }
     ]
    },
@@ -8836,10 +8836,10 @@
   }
  ],
  "news": {
-  "n": 29,
+  "n": 30,
   "status": "collecting",
-  "need": 31,
-  "now": 0.010152173913043487
+  "need": 30,
+  "now": -0.07258
  },
  "lookalike_now": {
   "mon_fri": {
@@ -8847,9 +8847,9 @@
     "beats_chance": true,
     "p": 0.0448,
     "base_rate": 19.6,
-    "rate_now": 26.0,
+    "rate_now": 32.0,
     "lookalikes_assigned": 2,
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "ratio": 1.04,
     "applied": false,
     "group": "Lookalikes most often assigned",
@@ -8860,9 +8860,9 @@
     "beats_chance": false,
     "p": 0.0597,
     "base_rate": 18.8,
-    "rate_now": 32.0,
-    "lookalikes_assigned": 3,
-    "as_of": "2026-12-09",
+    "rate_now": 22.0,
+    "lookalikes_assigned": 2,
+    "as_of": "2026-12-10",
     "ratio": 1.0,
     "applied": false
    }
@@ -8872,22 +8872,22 @@
     "beats_chance": true,
     "p": 0.005,
     "base_rate": 18.6,
-    "rate_now": 26.0,
-    "lookalikes_assigned": 3,
-    "as_of": "2026-12-09",
-    "ratio": 1.25,
+    "rate_now": 38.0,
+    "lookalikes_assigned": 2,
+    "as_of": "2026-12-10",
+    "ratio": 1.24,
     "applied": true,
     "group": "Lookalikes most often assigned",
-    "group_rate": 24.7,
-    "group_trades": 158
+    "group_rate": 24.5,
+    "group_trades": 159
    },
    "puts": {
     "beats_chance": false,
-    "p": 0.5622,
+    "p": 0.5274,
     "base_rate": 17.2,
     "rate_now": 14.0,
     "lookalikes_assigned": 0,
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "ratio": 1.0,
     "applied": false
    }
@@ -8897,9 +8897,9 @@
     "beats_chance": true,
     "p": 0.005,
     "base_rate": 16.9,
-    "rate_now": 26.0,
-    "lookalikes_assigned": 3,
-    "as_of": "2026-12-09",
+    "rate_now": 28.0,
+    "lookalikes_assigned": 4,
+    "as_of": "2026-12-10",
     "ratio": 1.37,
     "applied": true,
     "group": "Lookalikes most often assigned",
@@ -8910,9 +8910,9 @@
     "beats_chance": true,
     "p": 0.005,
     "base_rate": 19.2,
-    "rate_now": 32.0,
-    "lookalikes_assigned": 3,
-    "as_of": "2026-12-09",
+    "rate_now": 26.0,
+    "lookalikes_assigned": 4,
+    "as_of": "2026-12-10",
     "ratio": 1.31,
     "applied": true,
     "group": "Lookalikes most often assigned",
@@ -8925,9 +8925,9 @@
     "beats_chance": true,
     "p": 0.005,
     "base_rate": 17.6,
-    "rate_now": 32.0,
+    "rate_now": 28.0,
     "lookalikes_assigned": 3,
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "ratio": 1.36,
     "applied": true,
     "group": "Lookalikes most often assigned",
@@ -8936,11 +8936,11 @@
    },
    "puts": {
     "beats_chance": false,
-    "p": 0.2935,
+    "p": 0.2985,
     "base_rate": 19.6,
     "rate_now": 22.0,
-    "lookalikes_assigned": 2,
-    "as_of": "2026-12-09",
+    "lookalikes_assigned": 3,
+    "as_of": "2026-12-10",
     "ratio": 1.0,
     "applied": false
    }

@@ -1,8 +1,8 @@
 {
  "ticker": "AMD",
- "updated": "2026-12-10T04:07:39+00:00",
- "price": 437.85,
- "readings_from": "the close on 2026-12-09",
+ "updated": "2026-12-11T06:35:35+00:00",
+ "price": 407.45,
+ "readings_from": "the close on 2026-12-10",
  "history_from": "2016-12-12",
  "signals_tested": 30,
  "signals_missing": [],
@@ -15,35 +15,35 @@
  ],
  "current": {
   "gap_open": null,
-  "ret_1d": 0.04509,
-  "ret_5d": -0.04347,
-  "ret_20d": -0.15015,
-  "rsi14": 44.82093,
-  "pct_ma20": -0.06813,
-  "pct_ma50": -0.15747,
-  "hv20": 1.0727,
-  "vol_expansion": 0.94789,
-  "volume_ratio": 0.61526,
-  "range_ratio": 0.7445,
-  "rel_qqq_5d": -0.02461,
-  "qqq_5d": -0.01887,
-  "smh_5d": -0.04317,
-  "peers_1d": 0.02592,
-  "peers_5d": -0.06806,
-  "vix": 20.73,
-  "vix_chg_5d": 2.35,
-  "vix_term": 1.04631,
-  "tnx_chg_5d": -0.139,
-  "dxy_5d": -0.00161,
-  "oil_5d": -0.05805,
-  "wiki_spike": 0.58152,
-  "wiki_trend": 1.08851,
-  "days_to_earn": 55.0,
+  "ret_1d": -0.06943,
+  "ret_5d": -0.1692,
+  "ret_20d": -0.26307,
+  "rsi14": 41.05079,
+  "pct_ma20": -0.1192,
+  "pct_ma50": -0.20975,
+  "hv20": 1.05309,
+  "vol_expansion": 0.76703,
+  "volume_ratio": 0.69544,
+  "range_ratio": 1.41463,
+  "rel_qqq_5d": -0.11034,
+  "qqq_5d": -0.05886,
+  "smh_5d": -0.11868,
+  "peers_1d": -0.04122,
+  "peers_5d": -0.12109,
+  "vix": 26.23,
+  "vix_chg_5d": 7.77,
+  "vix_term": 1.08044,
+  "tnx_chg_5d": -0.147,
+  "dxy_5d": 0.006,
+  "oil_5d": -0.02904,
+  "wiki_spike": 0.57589,
+  "wiki_trend": 1.00907,
+  "days_to_earn": 54.0,
   "analyst_net_7d": 0.0,
   "analyst_net_30d": 1.0,
   "pt_net_30d": 1.0,
-  "pt_gap": 0.48453,
-  "days_since_rating": 28.0,
+  "pt_gap": 0.59529,
+  "days_since_rating": 29.0,
   "analyst_activity_7d": 0.0
  },
  "windows": [
@@ -763,7 +763,7 @@
      "label": "Past week vs Nasdaq-100",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.047656647053891686,
+     "lo": 0.04765680732481511,
      "hi": null,
      "r_train": -0.0296,
      "p_train": 0.7248,
@@ -780,7 +780,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.040609758228565,
+     "hi": -0.04060951047920993,
      "r_train": 0.0396,
      "p_train": 0.6382,
      "n_train": 59,
@@ -823,7 +823,7 @@
      "label": "Nasdaq-100 (QQQ) past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.022125292844190226,
+     "lo": 0.0221255244559063,
      "hi": null,
      "r_train": -0.039,
      "p_train": 0.6431,
@@ -840,7 +840,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.018023100697583526,
+     "hi": -0.01802327124364449,
      "r_train": 0.0757,
      "p_train": 0.369,
      "n_train": 59,
@@ -883,7 +883,7 @@
      "label": "Chip stocks (SMH) past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.02998035617184663,
+     "lo": 0.029980306785694927,
      "hi": null,
      "r_train": -0.0064,
      "p_train": 0.9392,
@@ -943,7 +943,7 @@
      "label": "Peer stocks' previous day",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.015152340473393524,
+     "lo": 0.01515240840607235,
      "hi": null,
      "r_train": 0.0393,
      "p_train": 0.6407,
@@ -960,7 +960,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.014900516865765346,
+     "hi": -0.014900524110126722,
      "r_train": -0.0154,
      "p_train": 0.8553,
      "n_train": 59,
@@ -1003,7 +1003,7 @@
      "label": "Peer stocks' past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.03418959156529418,
+     "lo": 0.03418961344261023,
      "hi": null,
      "r_train": 0.0484,
      "p_train": 0.5655,
@@ -1020,7 +1020,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.028054868616720095,
+     "hi": -0.028054798538385807,
      "r_train": 0.0268,
      "p_train": 0.7507,
      "n_train": 59,
@@ -1936,8 +1936,8 @@
     "hv20:size"
    ],
    "suggestion": {
-    "sigma_pct": 11.704,
-    "move_pct": 9.267,
+    "sigma_pct": 11.49,
+    "move_pct": 9.097,
     "target_rate": 0.15,
     "base_target_rate": 0.15,
     "lookalike": {
@@ -1945,9 +1945,9 @@
       "beats_chance": false,
       "p": 0.2438,
       "base_rate": 21.5,
-      "rate_now": 20.0,
-      "lookalikes_assigned": 5,
-      "as_of": "2026-12-09",
+      "rate_now": 26.0,
+      "lookalikes_assigned": 2,
+      "as_of": "2026-12-10",
       "ratio": 1.0,
       "applied": false
      },
@@ -1955,9 +1955,9 @@
       "beats_chance": false,
       "p": 0.6517,
       "base_rate": 19.0,
-      "rate_now": 10.0,
+      "rate_now": 6.0,
       "lookalikes_assigned": 0,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "ratio": 1.0,
       "applied": false
      }
@@ -1997,14 +1997,14 @@
      },
      {
       "move_pct": 5,
-      "rate": 0.30714285714285716
+      "rate": 0.29285714285714287
      },
      {
       "move_pct": 6,
       "rate": 0.2642857142857143
      }
     ],
-    "put_move_pct": 4.058,
+    "put_move_pct": 3.984,
     "put_target_rate": 0.25,
     "put_base_target_rate": 0.25,
     "put_exceed_table": [
@@ -2018,7 +2018,7 @@
      },
      {
       "move_pct": 1.5,
-      "rate": 0.35714285714285715
+      "rate": 0.35
      },
      {
       "move_pct": 2,
@@ -2026,7 +2026,7 @@
      },
      {
       "move_pct": 2.5,
-      "rate": 0.30714285714285716
+      "rate": 0.3
      },
      {
       "move_pct": 3,
@@ -2034,7 +2034,7 @@
      },
      {
       "move_pct": 4,
-      "rate": 0.2571428571428571
+      "rate": 0.25
      },
      {
       "move_pct": 5,
@@ -2764,7 +2764,7 @@
      "label": "Past week vs Nasdaq-100",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.05108859512652475,
+     "lo": 0.051088052863141664,
      "hi": null,
      "r_train": -0.0169,
      "p_train": 0.8421,
@@ -2781,7 +2781,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.03932569417126408,
+     "hi": -0.039325373609648384,
      "r_train": -0.0054,
      "p_train": 0.949,
      "n_train": 58,
@@ -2824,7 +2824,7 @@
      "label": "Nasdaq-100 (QQQ) past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.021964144169967392,
+     "lo": 0.021964766497853283,
      "hi": null,
      "r_train": -0.0378,
      "p_train": 0.6567,
@@ -2944,7 +2944,7 @@
      "label": "Peer stocks' previous day",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.015380714630973902,
+     "lo": 0.015380771642695523,
      "hi": null,
      "r_train": -0.0479,
      "p_train": 0.573,
@@ -2961,7 +2961,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.014557704695513013,
+     "hi": -0.014557497303388733,
      "r_train": -0.1211,
      "p_train": 0.1544,
      "n_train": 58,
@@ -3004,7 +3004,7 @@
      "label": "Peer stocks' past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.03441463780081999,
+     "lo": 0.0344145895019225,
      "hi": null,
      "r_train": 0.0594,
      "p_train": 0.4847,
@@ -3021,7 +3021,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.028101915815001655,
+     "hi": -0.028101786739707146,
      "r_train": 0.005,
      "p_train": 0.9532,
      "n_train": 58,
@@ -3968,8 +3968,8 @@
     "hv20:size"
    ],
    "suggestion": {
-    "sigma_pct": 15.11,
-    "move_pct": 10.378,
+    "sigma_pct": 14.834,
+    "move_pct": 10.188,
     "target_rate": 0.15,
     "base_target_rate": 0.15,
     "lookalike": {
@@ -3977,9 +3977,9 @@
       "beats_chance": false,
       "p": 0.393,
       "base_rate": 20.6,
-      "rate_now": 12.0,
+      "rate_now": 16.0,
       "lookalikes_assigned": 2,
-      "as_of": "2026-12-09",
+      "as_of": "2026-12-10",
       "ratio": 1.0,
       "applied": false
      },
@@ -3987,9 +3987,9 @@
       "beats_chance": false,
       "p": 0.2886,
       "base_rate": 20.9,
-      "rate_now": 12.0,
-      "lookalikes_assigned": 0,
-      "as_of": "2026-12-09",
+      "rate_now": 10.0,
+      "lookalikes_assigned": 1,
+      "as_of": "2026-12-10",
       "ratio": 1.0,
       "applied": false
      }
@@ -4017,11 +4017,11 @@
      },
      {
       "move_pct": 2.5,
-      "rate": 0.45255474452554745
+      "rate": 0.44525547445255476
      },
      {
       "move_pct": 3,
-      "rate": 0.4306569343065693
+      "rate": 0.4233576642335766
      },
      {
       "move_pct": 4,
@@ -4029,14 +4029,14 @@
      },
      {
       "move_pct": 5,
-      "rate": 0.30656934306569344
+      "rate": 0.29927007299270075
      },
      {
       "move_pct": 6,
       "rate": 0.27007299270072993
      }
     ],
-    "put_move_pct": 6.526,
+    "put_move_pct": 6.407,
     "put_target_rate": 0.25,
     "put_base_target_rate": 0.25,
     "put_exceed_table": [
@@ -4796,7 +4796,7 @@
      "label": "Past week vs Nasdaq-100",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.05237587923632492,
+     "lo": 0.05237570617989018,
      "hi": null,
      "r_train": -0.1037,
      "p_train": 0.1931,
@@ -4813,7 +4813,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.04182180680267977,
+     "hi": -0.04182124186345415,
      "r_train": 0.011,
      "p_train": 0.8907,
      "n_train": 66,
@@ -4856,7 +4856,7 @@
      "label": "Nasdaq-100 (QQQ) past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.025820724089342884,
+     "lo": 0.02582072639877464,
      "hi": null,
      "r_train": -0.1177,
      "p_train": 0.1397,
@@ -4873,7 +4873,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.019158138803342495,
+     "hi": -0.019158220123183467,
      "r_train": 0.1434,
      "p_train": 0.0721,
      "n_train": 66,
@@ -4916,7 +4916,7 @@
      "label": "Chip stocks (SMH) past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.03933009143016286,
+     "lo": 0.039329889330538714,
      "hi": null,
      "r_train": -0.0897,
      "p_train": 0.2602,
@@ -4933,7 +4933,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.023112590191193383,
+     "hi": -0.023112671637551485,
      "r_train": 0.0671,
      "p_train": 0.3996,
      "n_train": 66,
@@ -4976,7 +4976,7 @@
      "label": "Peer stocks' previous day",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.01686762613608017,
+     "lo": 0.01686765061432044,
      "hi": null,
      "r_train": -0.1265,
      "p_train": 0.1126,
@@ -4993,7 +4993,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.009742389065136109,
+     "hi": -0.009742337697303344,
      "r_train": 0.2209,
      "p_train": 0.0056,
      "n_train": 66,
@@ -5036,7 +5036,7 @@
      "label": "Peer stocks' past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.04306866594819342,
+     "lo": 0.043068551497738694,
      "hi": null,
      "r_train": -0.0034,
      "p_train": 0.9662,
@@ -5053,7 +5053,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.02536425411096238,
+     "hi": -0.025364256615857422,
      "r_train": 0.1992,
      "p_train": 0.0124,
      "n_train": 66,
@@ -5969,8 +5969,8 @@
     "hv20:size"
    ],
    "suggestion": {
-    "sigma_pct": 9.556,
-    "move_pct": 8.437,
+    "sigma_pct": 9.382,
+    "move_pct": 8.282,
     "target_rate": 0.15,
     "base_target_rate": 0.15,
     "lookalike": {
@@ -5978,9 +5978,9 @@
       "beats_chance": false,
       "p": 0.2637,
       "base_rate": 21.7,
-      "rate_now": 30.0,
-      "lookalikes_assigned": 4,
-      "as_of": "2026-12-09",
+      "rate_now": 26.0,
+      "lookalikes_assigned": 5,
+      "as_of": "2026-12-10",
       "ratio": 1.0,
       "applied": false
      },
@@ -5988,14 +5988,14 @@
       "beats_chance": true,
       "p": 0.0149,
       "base_rate": 20.8,
-      "rate_now": 18.0,
-      "lookalikes_assigned": 1,
-      "as_of": "2026-12-09",
-      "ratio": 0.88,
+      "rate_now": 10.0,
+      "lookalikes_assigned": 0,
+      "as_of": "2026-12-10",
+      "ratio": 0.83,
       "applied": true,
-      "group": "Middle third",
-      "group_rate": 17.3,
-      "group_trades": 133
+      "group": "Lookalikes least often assigned",
+      "group_rate": 16.1,
+      "group_trades": 137
      }
     },
     "n_sample": 156,
@@ -6025,7 +6025,7 @@
      },
      {
       "move_pct": 3,
-      "rate": 0.3141025641025641
+      "rate": 0.3076923076923077
      },
      {
       "move_pct": 4,
@@ -6033,15 +6033,15 @@
      },
      {
       "move_pct": 5,
-      "rate": 0.23717948717948717
+      "rate": 0.23076923076923078
      },
      {
       "move_pct": 6,
       "rate": 0.21794871794871795
      }
     ],
-    "put_move_pct": 3.535,
-    "put_target_rate": 0.2841,
+    "put_move_pct": 3.189,
+    "put_target_rate": 0.3012,
     "put_base_target_rate": 0.25,
     "put_exceed_table": [
      {
@@ -6058,23 +6058,23 @@
      },
      {
       "move_pct": 2,
-      "rate": 0.3782051282051282
+      "rate": 0.3717948717948718
      },
      {
       "move_pct": 2.5,
-      "rate": 0.33974358974358976
+      "rate": 0.3333333333333333
      },
      {
       "move_pct": 3,
-      "rate": 0.32051282051282054
+      "rate": 0.3141025641025641
      },
      {
       "move_pct": 4,
-      "rate": 0.2692307692307692
+      "rate": 0.26282051282051283
      },
      {
       "move_pct": 5,
-      "rate": 0.21794871794871795
+      "rate": 0.21153846153846154
      },
      {
       "move_pct": 6,
@@ -6800,7 +6800,7 @@
      "label": "Past week vs Nasdaq-100",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.04943567616794331,
+     "lo": 0.04943539196380975,
      "hi": null,
      "r_train": -0.1262,
      "p_train": 0.1079,
@@ -6817,7 +6817,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.039453594638511835,
+     "hi": -0.03945359354203959,
      "r_train": -0.0161,
      "p_train": 0.8372,
      "n_train": 68,
@@ -6860,7 +6860,7 @@
      "label": "Nasdaq-100 (QQQ) past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.025913367779437202,
+     "lo": 0.025913586336840266,
      "hi": null,
      "r_train": -0.0451,
      "p_train": 0.5656,
@@ -6877,7 +6877,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.011305965085371295,
+     "hi": -0.01130579262043796,
      "r_train": -0.0552,
      "p_train": 0.482,
      "n_train": 68,
@@ -6937,7 +6937,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.024748544557456453,
+     "hi": -0.024748660911412146,
      "r_train": -0.0663,
      "p_train": 0.3985,
      "n_train": 68,
@@ -6980,7 +6980,7 @@
      "label": "Peer stocks' previous day",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.014068493663327603,
+     "lo": 0.014068576874272265,
      "hi": null,
      "r_train": -0.093,
      "p_train": 0.2364,
@@ -6997,7 +6997,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.011710522167728943,
+     "hi": -0.011710540216110371,
      "r_train": 0.0478,
      "p_train": 0.5422,
      "n_train": 68,
@@ -7040,7 +7040,7 @@
      "label": "Peer stocks' past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.038383552452973035,
+     "lo": 0.038383578153757814,
      "hi": null,
      "r_train": -0.1006,
      "p_train": 0.1999,
@@ -7057,7 +7057,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.021122773181113164,
+     "hi": -0.02112295604544087,
      "r_train": -0.0834,
      "p_train": 0.2881,
      "n_train": 68,
@@ -7973,8 +7973,8 @@
     "hv20:size"
    ],
    "suggestion": {
-    "sigma_pct": 9.556,
-    "move_pct": 6.268,
+    "sigma_pct": 9.382,
+    "move_pct": 6.153,
     "target_rate": 0.15,
     "base_target_rate": 0.15,
     "lookalike": {
@@ -7982,9 +7982,9 @@
       "beats_chance": false,
       "p": 0.1741,
       "base_rate": 19.1,
-      "rate_now": 20.0,
-      "lookalikes_assigned": 0,
-      "as_of": "2026-12-09",
+      "rate_now": 16.0,
+      "lookalikes_assigned": 2,
+      "as_of": "2026-12-10",
       "ratio": 1.0,
       "applied": false
      },
@@ -7992,9 +7992,9 @@
       "beats_chance": false,
       "p": 0.393,
       "base_rate": 25.2,
-      "rate_now": 22.0,
-      "lookalikes_assigned": 2,
-      "as_of": "2026-12-09",
+      "rate_now": 18.0,
+      "lookalikes_assigned": 3,
+      "as_of": "2026-12-10",
       "ratio": 1.0,
       "applied": false
      }
@@ -8014,7 +8014,7 @@
      },
      {
       "move_pct": 1.5,
-      "rate": 0.37267080745341613
+      "rate": 0.36645962732919257
      },
      {
       "move_pct": 2,
@@ -8026,7 +8026,7 @@
      },
      {
       "move_pct": 3,
-      "rate": 0.3105590062111801
+      "rate": 0.2981366459627329
      },
      {
       "move_pct": 4,
@@ -8034,14 +8034,14 @@
      },
      {
       "move_pct": 5,
-      "rate": 0.19254658385093168
+      "rate": 0.18633540372670807
      },
      {
       "move_pct": 6,
       "rate": 0.16770186335403728
      }
     ],
-    "put_move_pct": 5.064,
+    "put_move_pct": 4.971,
     "put_target_rate": 0.25,
     "put_base_target_rate": 0.25,
     "put_exceed_table": [
@@ -8075,11 +8075,11 @@
      },
      {
       "move_pct": 5,
-      "rate": 0.2608695652173913
+      "rate": 0.2422360248447205
      },
      {
       "move_pct": 6,
-      "rate": 0.18633540372670807
+      "rate": 0.18012422360248448
      }
     ]
    },
@@ -8796,7 +8796,7 @@
      "label": "Past week vs Nasdaq-100",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.04954338198791062,
+     "lo": 0.049543264489562235,
      "hi": null,
      "r_train": -0.1223,
      "p_train": 0.1336,
@@ -8813,7 +8813,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.03972221714730948,
+     "hi": -0.03972226966023917,
      "r_train": 0.0091,
      "p_train": 0.911,
      "n_train": 63,
@@ -8856,7 +8856,7 @@
      "label": "Nasdaq-100 (QQQ) past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.025327442181473855,
+     "lo": 0.025327338772669846,
      "hi": null,
      "r_train": -0.0716,
      "p_train": 0.38,
@@ -8873,7 +8873,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.011618164577593569,
+     "hi": -0.011618322716865645,
      "r_train": -0.0869,
      "p_train": 0.2867,
      "n_train": 63,
@@ -8916,7 +8916,7 @@
      "label": "Chip stocks (SMH) past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.036923382997519655,
+     "lo": 0.03692335656921829,
      "hi": null,
      "r_train": -0.0155,
      "p_train": 0.8494,
@@ -8933,7 +8933,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.024754057102142867,
+     "hi": -0.02475433141579979,
      "r_train": -0.1239,
      "p_train": 0.1288,
      "n_train": 63,
@@ -8976,7 +8976,7 @@
      "label": "Peer stocks' previous day",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.014048456526627852,
+     "lo": 0.014048533932700714,
      "hi": null,
      "r_train": -0.0604,
      "p_train": 0.4592,
@@ -8993,7 +8993,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.012414787460294218,
+     "hi": -0.012414617434155527,
      "r_train": -0.0483,
      "p_train": 0.554,
      "n_train": 63,
@@ -9036,7 +9036,7 @@
      "label": "Peer stocks' past week",
      "target": "high_end",
      "kind": "tail",
-     "lo": 0.03724115973563195,
+     "lo": 0.03724093409332493,
      "hi": null,
      "r_train": -0.0781,
      "p_train": 0.3383,
@@ -9053,7 +9053,7 @@
      "target": "low_end",
      "kind": "tail",
      "lo": null,
-     "hi": -0.021833105829591037,
+     "hi": -0.021832989543219165,
      "r_train": -0.1509,
      "p_train": 0.0643,
      "n_train": 63,
@@ -9967,8 +9967,8 @@
    "pairs": [],
    "holding": [],
    "suggestion": {
-    "sigma_pct": 11.704,
-    "move_pct": 12.231,
+    "sigma_pct": 11.49,
+    "move_pct": 12.008,
     "target_rate": 0.15,
     "base_target_rate": 0.15,
     "lookalike": null,
@@ -9977,15 +9977,15 @@
     "exceed_table": [
      {
       "move_pct": 0.5,
-      "rate": 0.5123042505592841
+      "rate": 0.5100671140939598
      },
      {
       "move_pct": 1,
-      "rate": 0.49440715883668906
+      "rate": 0.49217002237136465
      },
      {
       "move_pct": 1.5,
-      "rate": 0.4720357941834452
+      "rate": 0.4697986577181208
      },
      {
       "move_pct": 2,
@@ -10001,18 +10001,18 @@
      },
      {
       "move_pct": 4,
-      "rate": 0.3825503355704698
+      "rate": 0.37360178970917224
      },
      {
       "move_pct": 5,
-      "rate": 0.3512304250559284
+      "rate": 0.34675615212527966
      },
      {
       "move_pct": 6,
-      "rate": 0.3221476510067114
+      "rate": 0.31543624161073824
      }
     ],
-    "put_move_pct": 6.462,
+    "put_move_pct": 6.344,
     "put_target_rate": 0.25,
     "put_base_target_rate": 0.25,
     "put_exceed_table": [
@@ -10030,7 +10030,7 @@
      },
      {
       "move_pct": 2,
-      "rate": 0.39373601789709173
+      "rate": 0.39149888143176736
      },
      {
       "move_pct": 2.5,
@@ -10042,15 +10042,15 @@
      },
      {
       "move_pct": 4,
-      "rate": 0.3333333333333333
+      "rate": 0.33109619686800895
      },
      {
       "move_pct": 5,
-      "rate": 0.31543624161073824
+      "rate": 0.31096196868008946
      },
      {
       "move_pct": 6,
-      "rate": 0.2796420581655481
+      "rate": 0.27069351230425054
      }
     ]
    },
@@ -10058,10 +10058,10 @@
   }
  ],
  "news": {
-  "n": 29,
+  "n": 30,
   "status": "collecting",
-  "need": 31,
-  "now": 0.1845064516129032
+  "need": 30,
+  "now": -0.03352250000000003
  },
  "lookalike_now": {
   "mon_fri": {
@@ -10069,9 +10069,9 @@
     "beats_chance": false,
     "p": 0.393,
     "base_rate": 20.6,
-    "rate_now": 12.0,
+    "rate_now": 16.0,
     "lookalikes_assigned": 2,
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "ratio": 1.0,
     "applied": false
    },
@@ -10079,9 +10079,9 @@
     "beats_chance": false,
     "p": 0.2886,
     "base_rate": 20.9,
-    "rate_now": 12.0,
-    "lookalikes_assigned": 0,
-    "as_of": "2026-12-09",
+    "rate_now": 10.0,
+    "lookalikes_assigned": 1,
+    "as_of": "2026-12-10",
     "ratio": 1.0,
     "applied": false
    }
@@ -10091,9 +10091,9 @@
     "beats_chance": false,
     "p": 0.2438,
     "base_rate": 21.5,
-    "rate_now": 20.0,
-    "lookalikes_assigned": 5,
-    "as_of": "2026-12-09",
+    "rate_now": 26.0,
+    "lookalikes_assigned": 2,
+    "as_of": "2026-12-10",
     "ratio": 1.0,
     "applied": false
    },
@@ -10101,9 +10101,9 @@
     "beats_chance": false,
     "p": 0.6517,
     "base_rate": 19.0,
-    "rate_now": 10.0,
+    "rate_now": 6.0,
     "lookalikes_assigned": 0,
-    "as_of": "2026-12-09",
+    "as_of": "2026-12-10",
     "ratio": 1.0,
     "applied": false
    }
@@ -10113,9 +10113,9 @@
     "beats_chance": false,
     "p": 0.1741,
     "base_rate": 19.1,
-    "rate_now": 20.0,
-    "lookalikes_assigned": 0,
-    "as_of": "2026-12-09",
+    "rate_now": 16.0,
+    "lookalikes_assigned": 2,
+    "as_of": "2026-12-10",
     "ratio": 1.0,
     "applied": false
    },
@@ -10123,9 +10123,9 @@
     "beats_chance": false,
     "p": 0.393,
     "base_rate": 25.2,
-    "rate_now": 22.0,
-    "lookalikes_assigned": 2,
-    "as_of": "2026-12-09",
+    "rate_now": 18.0,
+    "lookalikes_assigned": 3,
+    "as_of": "2026-12-10",
     "ratio": 1.0,
     "applied": false
    }
@@ -10135,9 +10135,9 @@
     "beats_chance": false,
     "p": 0.2637,
     "base_rate": 21.7,
-    "rate_now": 30.0,
-    "lookalikes_assigned": 4,
-    "as_of": "2026-12-09",
+    "rate_now": 26.0,
+    "lookalikes_assigned": 5,
+    "as_of": "2026-12-10",
     "ratio": 1.0,
     "applied": false
    },
@@ -10145,14 +10145,14 @@
     "beats_chance": true,
     "p": 0.0149,
     "base_rate": 20.8,
-    "rate_now": 18.0,
-    "lookalikes_assigned": 1,
-    "as_of": "2026-12-09",
-    "ratio": 0.88,
+    "rate_now": 10.0,
+    "lookalikes_assigned": 0,
+    "as_of": "2026-12-10",
+    "ratio": 0.83,
     "applied": true,
-    "group": "Middle third",
-    "group_rate": 17.3,
-    "group_trades": 133
+    "group": "Lookalikes least often assigned",
+    "group_rate": 16.1,
+    "group_trades": 137
    }
   }
  },
