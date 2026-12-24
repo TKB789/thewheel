@@ -1,6 +1,6 @@
 {
  "ticker": "BAC",
- "updated": "2026-12-24T19:31:03+00:00",
+ "updated": "2026-12-24T23:47:28+00:00",
  "price": 47.45,
  "prev_close": 46.89,
  "change_pct": 1.19,
@@ -587,7 +587,7 @@
      "ann_yield_pct": 6.6,
      "cash_needed": 3700.0,
      "open_interest": 2,
-     "volume": 2
+     "volume": 0
     },
     {
      "strike": 38.0,
@@ -1420,7 +1420,7 @@
      "ann_yield_pct": 5.6,
      "cash_needed": 3600.0,
      "open_interest": 1,
-     "volume": 1
+     "volume": 0
     },
     {
      "strike": 39.0,
