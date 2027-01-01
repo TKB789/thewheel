@@ -1,14 +1,14 @@
 {
  "ticker": "KO",
- "updated": "2027-01-01T01:39:27+00:00",
+ "updated": "2027-01-01T20:50:43+00:00",
  "price": 93.24,
- "prev_close": 94.7,
- "change_pct": -1.54,
- "hv20": 0.1075,
+ "prev_close": 94.11,
+ "change_pct": -0.92,
+ "hv20": 0.1097,
  "atm_iv": 0.1879,
- "rsi14": 47.7,
- "ma20": 94.37,
- "pct_vs_ma20": -1.2,
+ "rsi14": 43.2,
+ "ma20": 94.3,
+ "pct_vs_ma20": -1.13,
  "earnings_date": "2027-02-09",
  "ex_div_date": null,
  "dividend_rate": 2.12,
@@ -34,14 +34,14 @@
   {
    "name": "Premium level",
    "status": "good",
-   "value": "IV/HV 1.75",
+   "value": "IV/HV 1.71",
    "note": "Premium is rich. Options are priced for more movement than the stock has shown lately."
   },
   {
    "name": "Momentum",
    "status": "good",
-   "value": "RSI 48",
-   "note": "Momentum is normal (-1.2% vs its 20-day average)."
+   "value": "RSI 43",
+   "note": "Momentum is normal (-1.1% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -65,14 +65,14 @@
   {
    "name": "Premium level",
    "status": "good",
-   "value": "IV/HV 1.75",
+   "value": "IV/HV 1.71",
    "note": "Premium is rich. Options are priced for more movement than the stock has shown lately."
   },
   {
    "name": "Trend",
    "status": "good",
-   "value": "RSI 48",
-   "note": "Trend is steady (-1.2% vs its 20-day average)."
+   "value": "RSI 43",
+   "note": "Trend is steady (-1.1% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -1793,10 +1793,6 @@
  "session_date": "2026-12-31",
  "closes": [
   [
-   "2026-08-24",
-   91.99
-  ],
-  [
    "2026-08-25",
    91.64
   ],
@@ -2151,6 +2147,10 @@
   [
    "2026-12-30",
    94.11
+  ],
+  [
+   "2026-12-31",
+   93.24
   ]
  ]
 }

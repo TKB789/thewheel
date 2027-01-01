@@ -1,14 +1,14 @@
 {
  "ticker": "AVGO",
- "updated": "2027-01-01T01:39:21+00:00",
+ "updated": "2027-01-01T20:50:34+00:00",
  "price": 386.85,
- "prev_close": 397.98,
- "change_pct": -2.8,
- "hv20": 0.5544,
+ "prev_close": 393.69,
+ "change_pct": -1.74,
+ "hv20": 0.5599,
  "atm_iv": 0.3004,
- "rsi14": 62.5,
- "ma20": 361.76,
- "pct_vs_ma20": 6.94,
+ "rsi14": 59.1,
+ "ma20": 364.08,
+ "pct_vs_ma20": 6.25,
  "earnings_date": "2027-03-03",
  "ex_div_date": null,
  "dividend_rate": 2.88,
@@ -40,8 +40,8 @@
   {
    "name": "Momentum",
    "status": "bad",
-   "value": "RSI 62",
-   "note": "Stock is running hot (+6.9% vs its 20-day average). Higher chance it climbs through your strike."
+   "value": "RSI 59",
+   "note": "Stock is running hot (+6.3% vs its 20-day average). Higher chance it climbs through your strike."
   },
   {
    "name": "Put/call (open interest)",
@@ -71,8 +71,8 @@
   {
    "name": "Trend",
    "status": "good",
-   "value": "RSI 62",
-   "note": "Trend is steady (+6.9% vs its 20-day average)."
+   "value": "RSI 59",
+   "note": "Trend is steady (+6.3% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -3340,10 +3340,6 @@
  "session_date": "2026-12-31",
  "closes": [
   [
-   "2026-08-24",
-   358.76
-  ],
-  [
    "2026-08-25",
    356.74
   ],
@@ -3698,6 +3694,10 @@
   [
    "2026-12-30",
    393.69
+  ],
+  [
+   "2026-12-31",
+   386.85
   ]
  ]
 }

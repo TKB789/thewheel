@@ -1,14 +1,14 @@
 {
  "ticker": "ORCL",
- "updated": "2027-01-01T01:39:22+00:00",
+ "updated": "2027-01-01T20:50:36+00:00",
  "price": 111.04,
- "prev_close": 115.26,
- "change_pct": -3.66,
- "hv20": 0.6259,
+ "prev_close": 113.42,
+ "change_pct": -2.1,
+ "hv20": 0.6269,
  "atm_iv": 0.5118,
- "rsi14": 50.1,
- "ma20": 109.04,
- "pct_vs_ma20": 1.84,
+ "rsi14": 47.4,
+ "ma20": 109.23,
+ "pct_vs_ma20": 1.66,
  "earnings_date": "2027-03-11",
  "ex_div_date": "2027-01-08",
  "dividend_rate": 2.0,
@@ -40,8 +40,8 @@
   {
    "name": "Momentum",
    "status": "good",
-   "value": "RSI 50",
-   "note": "Momentum is normal (+1.8% vs its 20-day average)."
+   "value": "RSI 47",
+   "note": "Momentum is normal (+1.7% vs its 20-day average)."
   },
   {
    "name": "Ex-dividend",
@@ -77,8 +77,8 @@
   {
    "name": "Trend",
    "status": "good",
-   "value": "RSI 50",
-   "note": "Trend is steady (+1.8% vs its 20-day average)."
+   "value": "RSI 47",
+   "note": "Trend is steady (+1.7% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -3287,10 +3287,6 @@
  "session_date": "2026-12-31",
  "closes": [
   [
-   "2026-08-24",
-   142.45
-  ],
-  [
    "2026-08-25",
    144.76
   ],
@@ -3645,6 +3641,10 @@
   [
    "2026-12-30",
    113.42
+  ],
+  [
+   "2026-12-31",
+   111.04
   ]
  ]
 }

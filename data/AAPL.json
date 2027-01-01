@@ -1,14 +1,14 @@
 {
  "ticker": "AAPL",
- "updated": "2027-01-01T01:39:14+00:00",
+ "updated": "2027-01-01T20:50:27+00:00",
  "price": 337.33,
- "prev_close": 343.4,
- "change_pct": -1.77,
- "hv20": 0.2048,
+ "prev_close": 339.98,
+ "change_pct": -0.78,
+ "hv20": 0.2059,
  "atm_iv": 0.1585,
- "rsi14": 46.8,
- "ma20": 341.59,
- "pct_vs_ma20": -1.25,
+ "rsi14": 44.1,
+ "ma20": 340.91,
+ "pct_vs_ma20": -1.05,
  "earnings_date": "2027-01-28",
  "ex_div_date": null,
  "dividend_rate": 1.08,
@@ -40,8 +40,8 @@
   {
    "name": "Momentum",
    "status": "good",
-   "value": "RSI 47",
-   "note": "Momentum is normal (-1.2% vs its 20-day average)."
+   "value": "RSI 44",
+   "note": "Momentum is normal (-1.0% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -71,8 +71,8 @@
   {
    "name": "Trend",
    "status": "good",
-   "value": "RSI 47",
-   "note": "Trend is steady (-1.2% vs its 20-day average)."
+   "value": "RSI 44",
+   "note": "Trend is steady (-1.0% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -1900,10 +1900,6 @@
  "session_date": "2026-12-31",
  "closes": [
   [
-   "2026-08-24",
-   310.34
-  ],
-  [
    "2026-08-25",
    309.9
   ],
@@ -2258,6 +2254,10 @@
   [
    "2026-12-30",
    339.98
+  ],
+  [
+   "2026-12-31",
+   337.33
   ]
  ]
 }

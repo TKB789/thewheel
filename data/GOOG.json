@@ -1,14 +1,14 @@
 {
  "ticker": "GOOG",
- "updated": "2027-01-01T01:39:13+00:00",
+ "updated": "2027-01-01T20:50:26+00:00",
  "price": 277.68,
- "prev_close": 281.75,
- "change_pct": -1.44,
- "hv20": 0.3098,
+ "prev_close": 278.39,
+ "change_pct": -0.26,
+ "hv20": 0.2959,
  "atm_iv": 0.3491,
- "rsi14": 47.2,
- "ma20": 278.2,
- "pct_vs_ma20": -0.19,
+ "rsi14": 46.6,
+ "ma20": 277.66,
+ "pct_vs_ma20": 0.01,
  "earnings_date": "2027-02-03",
  "ex_div_date": null,
  "dividend_rate": 0.88,
@@ -33,15 +33,15 @@
   },
   {
    "name": "Premium level",
-   "status": "neutral",
-   "value": "IV/HV 1.13",
-   "note": "Premium is fairly priced against recent movement."
+   "status": "good",
+   "value": "IV/HV 1.18",
+   "note": "Premium is rich. Options are priced for more movement than the stock has shown lately."
   },
   {
    "name": "Momentum",
    "status": "good",
    "value": "RSI 47",
-   "note": "Momentum is normal (-0.2% vs its 20-day average)."
+   "note": "Momentum is normal (+0.0% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -64,15 +64,15 @@
   },
   {
    "name": "Premium level",
-   "status": "neutral",
-   "value": "IV/HV 1.13",
-   "note": "Premium is fairly priced against recent movement."
+   "status": "good",
+   "value": "IV/HV 1.18",
+   "note": "Premium is rich. Options are priced for more movement than the stock has shown lately."
   },
   {
    "name": "Trend",
    "status": "good",
    "value": "RSI 47",
-   "note": "Trend is steady (-0.2% vs its 20-day average)."
+   "note": "Trend is steady (+0.0% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -2049,10 +2049,6 @@
  "session_date": "2026-12-31",
  "closes": [
   [
-   "2026-08-24",
-   344.59
-  ],
-  [
    "2026-08-25",
    343.34
   ],
@@ -2407,6 +2403,10 @@
   [
    "2026-12-30",
    278.39
+  ],
+  [
+   "2026-12-31",
+   277.68
   ]
  ]
 }

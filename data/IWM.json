@@ -1,14 +1,14 @@
 {
  "ticker": "IWM",
- "updated": "2027-01-01T01:39:34+00:00",
+ "updated": "2027-01-01T20:50:50+00:00",
  "price": 259.94,
- "prev_close": 266.58,
- "change_pct": -2.49,
- "hv20": 0.1872,
+ "prev_close": 262.45,
+ "change_pct": -0.96,
+ "hv20": 0.1866,
  "atm_iv": 0.1045,
- "rsi14": 41.7,
- "ma20": 267.16,
- "pct_vs_ma20": -2.7,
+ "rsi14": 38.7,
+ "ma20": 266.31,
+ "pct_vs_ma20": -2.39,
  "earnings_date": null,
  "ex_div_date": null,
  "dividend_rate": null,
@@ -40,8 +40,8 @@
   {
    "name": "Momentum",
    "status": "good",
-   "value": "RSI 42",
-   "note": "Momentum is normal (-2.7% vs its 20-day average)."
+   "value": "RSI 39",
+   "note": "Momentum is normal (-2.4% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -71,8 +71,8 @@
   {
    "name": "Trend",
    "status": "good",
-   "value": "RSI 42",
-   "note": "Trend is steady (-2.7% vs its 20-day average)."
+   "value": "RSI 39",
+   "note": "Trend is steady (-2.4% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -2220,10 +2220,6 @@
  "session_date": "2026-12-31",
  "closes": [
   [
-   "2026-08-24",
-   297.97
-  ],
-  [
    "2026-08-25",
    299.23
   ],
@@ -2578,6 +2574,10 @@
   [
    "2026-12-30",
    262.45
+  ],
+  [
+   "2026-12-31",
+   259.94
   ]
  ]
 }

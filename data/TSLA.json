@@ -1,14 +1,14 @@
 {
  "ticker": "TSLA",
- "updated": "2027-01-01T01:39:19+00:00",
+ "updated": "2027-01-01T20:50:32+00:00",
  "price": 389.99,
- "prev_close": 384.24,
- "change_pct": 1.5,
- "hv20": 0.5148,
+ "prev_close": 387.54,
+ "change_pct": 0.63,
+ "hv20": 0.516,
  "atm_iv": 0.4266,
- "rsi14": 52.3,
- "ma20": 381.47,
- "pct_vs_ma20": 2.23,
+ "rsi14": 53.5,
+ "ma20": 379.74,
+ "pct_vs_ma20": 2.7,
  "earnings_date": "2027-01-27",
  "ex_div_date": null,
  "dividend_rate": null,
@@ -40,8 +40,8 @@
   {
    "name": "Momentum",
    "status": "good",
-   "value": "RSI 52",
-   "note": "Momentum is normal (+2.2% vs its 20-day average)."
+   "value": "RSI 54",
+   "note": "Momentum is normal (+2.7% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -71,8 +71,8 @@
   {
    "name": "Trend",
    "status": "good",
-   "value": "RSI 52",
-   "note": "Trend is steady (+2.2% vs its 20-day average)."
+   "value": "RSI 54",
+   "note": "Trend is steady (+2.7% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -3612,10 +3612,6 @@
  "session_date": "2026-12-31",
  "closes": [
   [
-   "2026-08-24",
-   348.95
-  ],
-  [
    "2026-08-25",
    350.25
   ],
@@ -3970,6 +3966,10 @@
   [
    "2026-12-30",
    387.54
+  ],
+  [
+   "2026-12-31",
+   389.99
   ]
  ]
 }

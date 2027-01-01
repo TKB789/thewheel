@@ -1,14 +1,14 @@
 {
  "ticker": "NVDA",
- "updated": "2027-01-01T01:39:15+00:00",
+ "updated": "2027-01-01T20:50:29+00:00",
  "price": 134.85,
- "prev_close": 140.11,
- "change_pct": -3.75,
- "hv20": 0.6855,
+ "prev_close": 136.67,
+ "change_pct": -1.33,
+ "hv20": 0.6795,
  "atm_iv": 0.3469,
- "rsi14": 43.8,
- "ma20": 135.53,
- "pct_vs_ma20": -0.5,
+ "rsi14": 42.5,
+ "ma20": 134.68,
+ "pct_vs_ma20": 0.13,
  "earnings_date": "2027-02-24",
  "ex_div_date": null,
  "dividend_rate": 1.0,
@@ -40,8 +40,8 @@
   {
    "name": "Momentum",
    "status": "good",
-   "value": "RSI 44",
-   "note": "Momentum is normal (-0.5% vs its 20-day average)."
+   "value": "RSI 43",
+   "note": "Momentum is normal (+0.1% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -71,8 +71,8 @@
   {
    "name": "Trend",
    "status": "good",
-   "value": "RSI 44",
-   "note": "Trend is steady (-0.5% vs its 20-day average)."
+   "value": "RSI 43",
+   "note": "Trend is steady (+0.1% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -2652,10 +2652,6 @@
  "session_date": "2026-12-31",
  "closes": [
   [
-   "2026-08-24",
-   208.48
-  ],
-  [
    "2026-08-25",
    213.05
   ],
@@ -3010,6 +3006,10 @@
   [
    "2026-12-30",
    136.67
+  ],
+  [
+   "2026-12-31",
+   134.85
   ]
  ]
 }

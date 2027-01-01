@@ -2457,6 +2457,7 @@ a72be168-8128-336e-9004-fcaabed3ecf8,2026-12-31T13:03+00:00,24/7 Wall St.,"What 
 5ecaff88-ae85-3c0c-b898-98deb8c4c4c4,2026-12-31T13:37+00:00,TIKR,"Claude “Feels Pretty Clunky” Next to Meta’s Muse, per SaaStr’s Jason Lemkin. That’s Great News for Meta",0.8074
 6978101f-8759-39a5-bf28-5a58ced9fa9a,2026-12-31T13:38+00:00,TIKR,Amazon Is Raising the Rent on Nvidia’s B200 Again. The GPU Glut Isn’t Here Yet,0.1779
 7d82cfda-3644-31c1-a8ea-590cbecde974,2026-12-31T13:38+00:00,MediaPost,"Amazon Deprecates Ad-Pacing Metrics, Says Data Unreliable",0.0129
+05fa14df-9b43-3142-8cdb-2b2ca83eca49,2026-12-31T13:45+00:00,MarketBeat,Citi's 6 Top Internet Stocks for 2027 Have One Big Catalyst in Common,0.6486
 e7653b49-d892-33ba-873b-a2add555bccf,2026-12-31T13:52+00:00,24/7 Wall St.,Dan Ives Sees Up to 51% Upside in Microsoft From Here,0.5267
 0312ae18-bdae-309f-9a0a-f41ad8b95542,2026-12-31T14:00+00:00,Trefis,Why Should Amazon Stock Holders Watch This Number?,0.795
 7bcd25bd-a7f4-34cb-81e7-479bfaae289a,2026-12-31T14:05+00:00,24/7 Wall St.,"‘AMD Venice Will Blow the Rest of the Market Out of the Water,’ Says SemiAnalysis’ Sagar Kumathe. AMD Is Up 118% This Year as AI Agents Lift CPU Demand",-0.1379
@@ -2472,6 +2473,7 @@ f9130c9e-f152-421f-9600-921dd047f718,2026-12-31T15:05+00:00,Yahoo Finance Video,
 88703d7d-6431-3d9d-a61b-0e35582c6707,2026-12-31T16:24+00:00,Insider Monkey,Why Amazon.com (AMZN) Remains a Top Conviction Bet in Cloud Computing,0.6597
 d9657262-e535-3be7-9622-951461fabaee,2026-12-31T16:42+00:00,Insider Monkey,Data Center ROI Confidence Offsets Capital Spending Concerns at Amazon.com (AMZN),0.8957
 07aa8195-5b57-31e9-a71f-ee7739a2c716,2026-12-31T17:16+00:00,Barchart,Amazon Is the Only Hyperscaler Beating the Nasdaq-100 in 2026. Here’s Why.,0.6597
+42780fbf-7d0c-344a-8e5d-6c99cb75c7f2,2026-12-31T17:20+00:00,MarketBeat,Amazon Partners With AI Shopping Agent Instinct: Could Meta's Muse Be Next?,0.3182
 7e7c1628-c74f-33a8-9636-9a11eaecb052,2026-12-31T17:30+00:00,Motley Fool,Not Nvidia. Not Alphabet. This Stock Is My Top Holding for the AI Era,-0.3182
 bdda7860-c2b8-3212-8be4-209e5009b3f6,2026-12-31T18:17+00:00,24/7 Wall St.,Tom Lee Has a New Favorite Magnificent 7 Stock for 2027 and It’s Not Tesla,0.886
 8a484151-87e6-3532-8168-fc90fe850f2e,2026-12-31T18:58+00:00,24/7 Wall St.,Plug Power Is Sliding 5% Today and Has Lost 49% in 2026 as It Hovers Near $1. What Will It Take to Get PLUG Stock Back to $1.50?,0.6369
@@ -2489,3 +2491,19 @@ a3d4dcca-9d05-3d7c-a3af-9767967c23c4,2026-12-31T22:36+00:00,Motley Fool,3 Tech G
 59e87ee6-7fac-3971-a663-af949a69446e,2026-12-31T22:36+00:00,Motley Fool,MercadoLibre vs. Shopify: Which Stock Is a Better Buy for 2027?,0.4404
 566b28c6-0bdf-3f3b-9f24-0f31ba39f6dc,2026-12-31T23:13+00:00,Simply Wall St.,Is Corning (GLW) Undervalued As AI Data Center Deals Lift Its Growth Story?,0.836
 02e43979-99aa-3ca6-81a0-ad7f164b0661,2027-01-01T00:10+00:00,Simply Wall St.,Amazon.com (AMZN) Starts Delivery Robot Trials In Austin,0.6369
+9f99e7eb-e47a-389a-8c86-14a3b99cb3c2,2027-01-01T06:00+00:00,TIKR,AI Capex Is Now “More Dependent on External Financing.” Micron’s Biggest Buyers Are Leaning on Credit Markets,0.765
+71b97865-cb83-3d65-99f7-fb9652976587,2027-01-01T10:36+00:00,Motley Fool,The Next Amazon Is Already Here in 2027. And It’s Trading for a Massive Discount,0.2263
+13a99f26-2877-3397-ad7e-97bf997e40a6,2027-01-01T11:50+00:00,TIKR,Anthropic Is Up 74% Since Its IPO While Amazon Has Barely Moved. Is Amazon’s “15% of Anthropic” Being Ignored?,0.0258
+388890a0-8482-325d-a26b-57f6ef061ce9,2027-01-01T12:13+00:00,TIKR,Cathie Wood Just Sold $7 Million of Amazon Across 2 ARK Funds,0.5574
+75ef9a56-c000-328d-bc98-e70def18f811,2027-01-01T12:32+00:00,Trefis,How Much Further Could Take-Two Stock Fall?,-0.128
+fa946639-74cd-3706-b7fa-db646495ea97,2027-01-01T12:37+00:00,TIKR,"Opinion: “Three to Four Trillion” Is Going to Be Spent on AI Infrastructure, per Dan Ives. Time to Buy Nvidia?",0.1477
+860b01e0-46cb-3147-9efe-e99d15d0f5b2,2027-01-01T12:47+00:00,24/7 Wall St.,"Amazon, Meta and Google Keep Ohio’s Full Tax Break Into the 2050s",-0.0258
+11ff484b-0d9e-39d3-b2ab-e3d83af014d1,2027-01-01T12:58+00:00,24/7 Wall St.,"The Better Anthropic Stock Does, the Longer It May Wait for the S&P 500",0.6124
+39726394-b627-35ff-ba6f-7bab7d9fa0c8,2027-01-01T13:00+00:00,Trefis,Grand Theft Auto VI Sales Won't Decide Take-Two Stock,0.9081
+505b03af-df7e-3ab7-bbd1-bb6158ee2a65,2027-01-01T13:10+00:00,Trefis,Anthropic Shared Private Chat Titles. Should You Sell?,0.34
+b586a9d2-719c-3f08-9b1f-ccdac975b314,2027-01-01T14:12+00:00,24/7 Wall St.,Amazon Was the Only Hyperscaler Stock to Beat the Nasdaq-100 in 2026,0.5719
+5dee2cdd-6e23-38e9-bf80-845ea56d0853,2027-01-01T16:35+00:00,Motley Fool,I'm Picking the Best Stock in Every Sector for 2027. Here's My Top Communications Services Stock.,0.802
+d5629871-5b61-3b29-84ad-742bbf09f75e,2027-01-01T17:11+00:00,24/7 Wall St.,"Delaware Decided His Amazon Stock Was Abandoned and Took Over the Account. By 2015 the Shares Would Have Been Worth About $100,000. What Was Left for Him to Claim Was About $8,000",0.5267
+b105172e-c240-3ef1-84a8-0814f9d7fdfd,2027-01-01T18:00+00:00,Kiplinger,How Much Risk is AI Market Concentration Posing?,-0.4939
+80727cb7-fac4-371b-bb61-95d6c7ed0dc4,2027-01-01T19:00+00:00,TipRanks,Here Comes 2027: Analysts Choose 3 Top Picks for the New Year,0.7964
+c9610477-77c8-3dde-99b3-d885a5800571,2027-01-01T19:15+00:00,Motley Fool,"The Worst-Performing ""Magnificent Seven"" Stock of 2026 Could Be the List's Best in 2027",0.5187

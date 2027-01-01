@@ -1,14 +1,14 @@
 {
  "ticker": "AMD",
- "updated": "2027-01-01T01:39:20+00:00",
+ "updated": "2027-01-01T20:50:33+00:00",
  "price": 466.37,
- "prev_close": 476.95,
- "change_pct": -2.22,
- "hv20": 0.8081,
+ "prev_close": 473.05,
+ "change_pct": -1.41,
+ "hv20": 0.8084,
  "atm_iv": 0.4488,
- "rsi14": 50.3,
- "ma20": 459.74,
- "pct_vs_ma20": 1.44,
+ "rsi14": 48.9,
+ "ma20": 460.17,
+ "pct_vs_ma20": 1.35,
  "earnings_date": "2027-02-02",
  "ex_div_date": null,
  "dividend_rate": null,
@@ -40,8 +40,8 @@
   {
    "name": "Momentum",
    "status": "good",
-   "value": "RSI 50",
-   "note": "Momentum is normal (+1.4% vs its 20-day average)."
+   "value": "RSI 49",
+   "note": "Momentum is normal (+1.3% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -71,8 +71,8 @@
   {
    "name": "Trend",
    "status": "good",
-   "value": "RSI 50",
-   "note": "Trend is steady (+1.4% vs its 20-day average)."
+   "value": "RSI 49",
+   "note": "Trend is steady (+1.3% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -4860,10 +4860,6 @@
  "session_date": "2026-12-31",
  "closes": [
   [
-   "2026-08-24",
-   456.75
-  ],
-  [
    "2026-08-25",
    479.18
   ],
@@ -5218,6 +5214,10 @@
   [
    "2026-12-30",
    473.05
+  ],
+  [
+   "2026-12-31",
+   466.37
   ]
  ]
 }

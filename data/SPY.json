@@ -1,14 +1,14 @@
 {
  "ticker": "SPY",
- "updated": "2027-01-01T01:39:30+00:00",
+ "updated": "2027-01-01T20:50:47+00:00",
  "price": 723.41,
- "prev_close": 736.27,
- "change_pct": -1.75,
- "hv20": 0.2023,
+ "prev_close": 729.61,
+ "change_pct": -0.85,
+ "hv20": 0.2042,
  "atm_iv": 0.0913,
- "rsi14": 50.8,
- "ma20": 722.66,
- "pct_vs_ma20": 0.1,
+ "rsi14": 47.5,
+ "ma20": 721.89,
+ "pct_vs_ma20": 0.21,
  "earnings_date": null,
  "ex_div_date": null,
  "dividend_rate": null,
@@ -40,8 +40,8 @@
   {
    "name": "Momentum",
    "status": "good",
-   "value": "RSI 51",
-   "note": "Momentum is normal (+0.1% vs its 20-day average)."
+   "value": "RSI 48",
+   "note": "Momentum is normal (+0.2% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -71,8 +71,8 @@
   {
    "name": "Trend",
    "status": "good",
-   "value": "RSI 51",
-   "note": "Trend is steady (+0.1% vs its 20-day average)."
+   "value": "RSI 48",
+   "note": "Trend is steady (+0.2% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -4716,10 +4716,6 @@
  "session_date": "2026-12-31",
  "closes": [
   [
-   "2026-08-24",
-   763.47
-  ],
-  [
    "2026-08-25",
    765.91
   ],
@@ -5074,6 +5070,10 @@
   [
    "2026-12-30",
    729.61
+  ],
+  [
+   "2026-12-31",
+   723.41
   ]
  ]
 }

@@ -1,14 +1,14 @@
 {
  "ticker": "DIS",
- "updated": "2027-01-01T01:39:28+00:00",
+ "updated": "2027-01-01T20:50:45+00:00",
  "price": 133.12,
- "prev_close": 135.5,
- "change_pct": -1.76,
- "hv20": 0.2025,
+ "prev_close": 134.86,
+ "change_pct": -1.29,
+ "hv20": 0.2088,
  "atm_iv": 0.2152,
- "rsi14": 65.0,
- "ma20": 131.9,
- "pct_vs_ma20": 0.92,
+ "rsi14": 59.2,
+ "ma20": 131.99,
+ "pct_vs_ma20": 0.86,
  "earnings_date": "2027-02-01",
  "ex_div_date": "2027-06-11",
  "dividend_rate": 2.0,
@@ -34,13 +34,13 @@
   {
    "name": "Premium level",
    "status": "neutral",
-   "value": "IV/HV 1.06",
+   "value": "IV/HV 1.03",
    "note": "Premium is fairly priced against recent movement."
   },
   {
    "name": "Momentum",
    "status": "good",
-   "value": "RSI 65",
+   "value": "RSI 59",
    "note": "Momentum is normal (+0.9% vs its 20-day average)."
   },
   {
@@ -65,13 +65,13 @@
   {
    "name": "Premium level",
    "status": "neutral",
-   "value": "IV/HV 1.06",
+   "value": "IV/HV 1.03",
    "note": "Premium is fairly priced against recent movement."
   },
   {
    "name": "Trend",
    "status": "good",
-   "value": "RSI 65",
+   "value": "RSI 59",
    "note": "Trend is steady (+0.9% vs its 20-day average)."
   },
   {
@@ -2513,10 +2513,6 @@
  "session_date": "2026-12-31",
  "closes": [
   [
-   "2026-08-24",
-   110.61
-  ],
-  [
    "2026-08-25",
    111.25
   ],
@@ -2871,6 +2867,10 @@
   [
    "2026-12-30",
    134.86
+  ],
+  [
+   "2026-12-31",
+   133.12
   ]
  ]
 }

@@ -1,14 +1,14 @@
 {
  "ticker": "PFE",
- "updated": "2027-01-01T01:39:28+00:00",
+ "updated": "2027-01-01T20:50:44+00:00",
  "price": 26.41,
- "prev_close": 26.67,
- "change_pct": -0.97,
- "hv20": 0.2805,
+ "prev_close": 26.55,
+ "change_pct": -0.53,
+ "hv20": 0.2748,
  "atm_iv": 0.1906,
- "rsi14": 40.1,
- "ma20": 27.25,
- "pct_vs_ma20": -3.08,
+ "rsi14": 38.7,
+ "ma20": 27.14,
+ "pct_vs_ma20": -2.69,
  "earnings_date": "2027-02-02",
  "ex_div_date": "2027-01-22",
  "dividend_rate": 1.72,
@@ -34,14 +34,14 @@
   {
    "name": "Premium level",
    "status": "bad",
-   "value": "IV/HV 0.68",
+   "value": "IV/HV 0.69",
    "note": "Premium is thin. The stock has been moving more than options are paying for."
   },
   {
    "name": "Momentum",
    "status": "good",
-   "value": "RSI 40",
-   "note": "Momentum is normal (-3.1% vs its 20-day average)."
+   "value": "RSI 39",
+   "note": "Momentum is normal (-2.7% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -65,14 +65,14 @@
   {
    "name": "Premium level",
    "status": "bad",
-   "value": "IV/HV 0.68",
+   "value": "IV/HV 0.69",
    "note": "Premium is thin. The stock has been moving more than options are paying for."
   },
   {
    "name": "Trend",
    "status": "good",
-   "value": "RSI 40",
-   "note": "Trend is steady (-3.1% vs its 20-day average)."
+   "value": "RSI 39",
+   "note": "Trend is steady (-2.7% vs its 20-day average)."
   },
   {
    "name": "Put/call (open interest)",
@@ -1041,10 +1041,6 @@
  "session_date": "2026-12-31",
  "closes": [
   [
-   "2026-08-24",
-   27.97
-  ],
-  [
    "2026-08-25",
    28.57
   ],
@@ -1399,6 +1395,10 @@
   [
    "2026-12-30",
    26.55
+  ],
+  [
+   "2026-12-31",
+   26.41
   ]
  ]
 }

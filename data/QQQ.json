@@ -1,14 +1,14 @@
 {
  "ticker": "QQQ",
- "updated": "2027-01-01T01:39:32+00:00",
+ "updated": "2027-01-01T20:50:48+00:00",
  "price": 662.52,
- "prev_close": 674.72,
- "change_pct": -1.81,
- "hv20": 0.2737,
+ "prev_close": 669.63,
+ "change_pct": -1.06,
+ "hv20": 0.2757,
  "atm_iv": 0.1425,
- "rsi14": 51.9,
- "ma20": 659.22,
- "pct_vs_ma20": 0.5,
+ "rsi14": 48.9,
+ "ma20": 659.03,
+ "pct_vs_ma20": 0.53,
  "earnings_date": null,
  "ex_div_date": null,
  "dividend_rate": null,
@@ -40,7 +40,7 @@
   {
    "name": "Momentum",
    "status": "good",
-   "value": "RSI 52",
+   "value": "RSI 49",
    "note": "Momentum is normal (+0.5% vs its 20-day average)."
   },
   {
@@ -71,7 +71,7 @@
   {
    "name": "Trend",
    "status": "good",
-   "value": "RSI 52",
+   "value": "RSI 49",
    "note": "Trend is steady (+0.5% vs its 20-day average)."
   },
   {
@@ -5420,10 +5420,6 @@
  "session_date": "2026-12-31",
  "closes": [
   [
-   "2026-08-24",
-   706.32
-  ],
-  [
    "2026-08-25",
    710.72
   ],
@@ -5778,6 +5774,10 @@
   [
    "2026-12-30",
    669.63
+  ],
+  [
+   "2026-12-31",
+   662.52
   ]
  ]
 }
